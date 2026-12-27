@@ -1,0 +1,27 @@
+# 长沙工业学院·长工学子网站 —— Netlify 部署配置
+# 用法：在 Netlify 新建站点时选择本文件夹（推荐 Netlify CLI：登录后在本文件夹执行
+#   npm install && npx netlify deploy --prod --dir=.
+# 或连接 Git 仓库；拖拽上传也支持，但本站体积较大时建议用 CLI）。
+# 构建命令留空即可：Netlify 会自动安装 package.json 中的依赖（@netlify/blobs）
+# 并把 netlify/functions/visit.mjs、comments.mjs 分别部署为 /api/visit 与 /api/comments。
+# 首次部署后打开 https://<你的站点>/api/visit，应返回
+#   {"ok":true,"totalVisits":0,"uniqueUsers":0,"updatedAt":null}  → 说明统计已从 0 就绪；
+# 打开 https://<你的站点>/api/comments，应返回 {"ok":true,"items":[],"total":0} → 评语接口就绪。
+
+[build]
+  publish = "."
+  functions = "netlify/functions"
+
+# 访问统计接口由 Functions v2 的 config.path 直接挂到 /api/visit
+# （见 netlify/functions/visit.mjs），无需额外重定向规则。
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "SAMEORIGIN"
+    Referrer-Policy = "strict-origin-when-cross-origin"

@@ -1,0 +1,2046 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0e2a4d">
+  <title>长沙工业学院·长工学子网站</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- 顶部导航 -->
+  <header class="site-header" id="siteHeader">
+    <a class="brand" href="#home" aria-label="长沙工业学院首页">
+      <span class="brand-emblem" aria-hidden="true">
+        <img decoding="async" src="assets/images/logo.png" alt="长沙工业学院校徽">
+      </span>
+      <span class="brand-text">
+        <span class="brand-cn">长沙工业学院</span>
+        <span class="brand-en">Changsha Institute of Technology</span>
+      </span>
+    </a>
+
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#home">首页</a>
+      <a href="#about">学校概况</a>
+      <a href="#majors">专业培育</a>
+      <a href="#lab">实验资源</a>
+      <a href="#life">学校生活</a>
+      <a href="#features">学校特色</a>
+      <a href="#competition">竞赛证书</a>
+      <a href="#admissions">招生动态</a>
+      <a href="#cooperation">企业合作</a>
+      <a href="#day">长工人的一天</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="icon-btn map-btn" id="mapBtn" type="button" aria-label="查看校园 3D 地图" title="校园 3D 地图" aria-expanded="false" aria-controls="mapOverlay">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z"/>
+          <path d="M12 3v9m0 0l8-4.5M12 12l-8-4.5M12 12v9"/>
+        </svg>
+        <span class="map-btn-text">3D地图</span>
+      </button>
+      <button class="icon-btn search-btn" id="searchBtn" aria-label="搜索网页内容" aria-expanded="false" aria-controls="searchOverlay">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/>
+        </svg>
+      </button>
+      <button class="icon-btn menu-btn" id="menuBtn" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- 全站搜索 -->
+  <div class="search-overlay" id="searchOverlay" role="dialog" aria-modal="true" aria-label="站内搜索">
+    <div class="search-panel" role="search">
+      <div class="search-head">
+        <div class="search-field">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/>
+          </svg>
+          <input class="search-input" id="searchInput" type="search" placeholder="搜索校园内容：招生、竞赛、图书馆…" autocomplete="off" enterkeyhint="search" aria-label="输入关键词搜索网页内容">
+          <button class="search-clear" id="searchClear" type="button" aria-label="清空输入" hidden>
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+          </button>
+        </div>
+        <button class="search-close" id="searchClose" type="button" aria-label="关闭搜索">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+      <div class="search-body" id="searchBody">
+        <div class="search-block" id="searchHotBlock">
+          <p class="search-block-title">热门关键词</p>
+          <div class="search-hot" id="searchHot">
+            <button type="button" class="search-chip" data-q="校训">校训</button>
+            <button type="button" class="search-chip" data-q="专业培育">专业培育</button>
+            <button type="button" class="search-chip" data-q="宣传片">宣传片</button>
+            <button type="button" class="search-chip" data-q="图书馆">图书馆</button>
+            <button type="button" class="search-chip" data-q="挑战杯">挑战杯</button>
+            <button type="button" class="search-chip" data-q="分数线">分数线</button>
+            <button type="button" class="search-chip" data-q="企业合作">企业合作</button>
+            <button type="button" class="search-chip" data-q="长工人的一天">长工人的一天</button>
+            <button type="button" class="search-chip" data-q="学校概况">学校概况</button>
+            <button type="button" class="search-chip" data-q="校园风光">校园风光</button>
+            <button type="button" class="search-chip" data-q="学校生活">学校生活</button>
+            <button type="button" class="search-chip" data-q="学校特色">学校特色</button>
+            <button type="button" class="search-chip" data-q="实验资源">实验资源</button>
+            <button type="button" class="search-chip" data-q="招生动态">招生动态</button>
+            <button type="button" class="search-chip" data-q="竞赛证书">竞赛证书</button>
+            <button type="button" class="search-chip" data-q="软件工程学院">软件工程学院</button>
+            <button type="button" class="search-chip" data-q="机电工程学院">机电工程学院</button>
+            <button type="button" class="search-chip" data-q="电子信息工程学院">电子信息工程学院</button>
+            <button type="button" class="search-chip" data-q="经济与管理学院">经济与管理学院</button>
+            <button type="button" class="search-chip" data-q="网络空间安全学院">网络空间安全学院</button>
+            <button type="button" class="search-chip" data-q="艺术与设计学院">艺术与设计学院</button>
+            <button type="button" class="search-chip" data-q="食宿">食宿</button>
+            <button type="button" class="search-chip" data-q="校徽">校徽</button>
+            <button type="button" class="search-chip" data-q="投档线">投档线</button>
+            <button type="button" class="search-chip" data-q="华为">华为</button>
+            <button type="button" class="search-chip" data-q="蓝桥杯">蓝桥杯</button>
+            <button type="button" class="search-chip" data-q="四六级">四六级</button>
+            <button type="button" class="search-chip" data-q="长工大学伴">长工大学伴</button>
+          </div>
+          <p class="search-tip">输入关键词，直接跳转到对应板块或打开学院详情全文</p>
+        </div>
+        <div class="search-result-head" id="searchResultHead" hidden></div>
+        <div class="search-results" id="searchResults" role="listbox" aria-label="搜索结果"></div>
+        <div class="search-empty" id="searchEmpty" hidden>
+          <strong>没有找到相关内容</strong>
+          <span>换个关键词试试，或点击上方热门关键词</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 校园 3D 地图（弹层内嵌 assets/map/3d-campus.html，首次打开时才加载） -->
+  <div class="map-overlay" id="mapOverlay" role="dialog" aria-modal="true" aria-label="校园 3D 地图">
+    <div class="map-panel">
+      <div class="map-head">
+        <div class="map-title">
+          <span class="map-badge" aria-hidden="true">3D</span>
+          <strong>校园 3D 地图</strong>
+        </div>
+        <button class="map-close" id="mapClose" type="button" aria-label="关闭校园 3D 地图">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+      <div class="map-stage" id="campusMapStage" aria-label="3D 地图内容区域">
+        <iframe class="map-frame" id="mapFrame" title="长沙工业学院 3D 校园地图" data-src="assets/map/3d-campus.html" allow="fullscreen; autoplay; xr-spatial-tracking" allowfullscreen></iframe>
+        <noscript><p class="map-noscript">请开启 JavaScript 后查看 3D 校园地图。</p></noscript>
+      </div>
+    </div>
+  </div>
+
+  <!-- 校园评语弹层：可查看 25 条精选评语，并提交自己的评语（Netlify Functions + Blobs；本地预览由 serve.py 模拟） -->
+  <div class="comment-overlay" id="commentOverlay" role="dialog" aria-modal="true" aria-labelledby="commentTitle">
+    <div class="comment-panel">
+      <div class="comment-head">
+        <div class="comment-heading">
+          <span class="comment-badge" aria-hidden="true">评语</span>
+          <div>
+            <strong id="commentTitle">写给长工的一句话</strong>
+            <p>把想对长沙工业学院说的话留在这里</p>
+          </div>
+        </div>
+        <button class="comment-close" id="commentClose" type="button" aria-label="关闭评语窗口">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+      <div class="comment-body" id="commentBody">
+        <form class="comment-form" id="commentForm" novalidate>
+          <div class="comment-row">
+            <label class="comment-label" for="commentName">昵称 <span>选填，最多 12 字</span></label>
+            <input class="comment-input" id="commentName" name="name" type="text" maxlength="12" placeholder="匿名同学" autocomplete="off">
+          </div>
+          <label class="comment-label" for="commentText">你的评语 <span>最多 200 字</span></label>
+          <textarea class="comment-textarea" id="commentText" name="text" rows="3" maxlength="200" placeholder="比如：云湖的晚风、图书馆的灯、实训室里的第一次动手……写下你眼中的长工。" required></textarea>
+          <div class="comment-form-foot">
+            <span class="comment-count" id="commentCount">0 / 200</span>
+            <span class="comment-status" id="commentStatus" role="status" aria-live="polite"></span>
+            <button class="comment-submit" id="commentSubmit" type="submit">发表评语</button>
+          </div>
+        </form>
+        <p class="comment-privacy">评语会公开展示在本页面，请勿填写个人隐私信息或网址链接；同一访客 20 秒内可发表 1 条。</p>
+        <p class="comment-offline" id="commentOffline" hidden>当前未连接评语服务，暂时无法发表（直接双击本地 HTML 打开时属正常现象）；部署到 Netlify 后即可正常提交。</p>
+        <section class="comment-section" aria-labelledby="commentNewTitle">
+          <h4 class="comment-sec-title" id="commentNewTitle">最新评语 <span class="comment-sec-count" id="commentNewCount"></span></h4>
+          <ul class="comment-list" id="commentListNew">
+            <li class="comment-empty">还没有新留言，来写第一条吧。</li>
+          </ul>
+        </section>
+        <section class="comment-section" aria-labelledby="commentPickTitle">
+          <h4 class="comment-sec-title" id="commentPickTitle">精选评语 <span class="comment-sec-count" id="commentPickCount">25 条 · 师生与家长寄语</span></h4>
+          <ul class="comment-list" id="commentListPick"></ul>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <!-- 首屏全屏轮播 -->
+  <section class="hero" id="home" aria-label="校园风光轮播">
+    <div class="slides" id="slides">
+      <div class="slide is-active" data-index="0">
+        <picture>
+          <source media="(max-width: 820px)" srcset="assets/images/carousel-campus-m.jpg" type="image/jpeg">
+          <img decoding="async" src="assets/images/carousel-campus.jpg" alt="长沙工业学院校园全景">
+        </picture>
+        <div class="slide-mask"></div>
+      </div>
+      <div class="slide" data-index="1">
+        <picture>
+          <source media="(max-width: 820px)" srcset="assets/images/carousel-library-m.jpg" type="image/jpeg">
+          <img decoding="async" src="assets/images/carousel-library.jpg" alt="长沙工业学院图书馆">
+        </picture>
+        <div class="slide-mask"></div>
+      </div>
+      <div class="slide" data-index="2">
+        <picture>
+          <source media="(max-width: 820px)" srcset="assets/images/carousel-sports-m.jpg" type="image/jpeg">
+          <img decoding="async" src="assets/images/carousel-sports.png" alt="长沙工业学院运动场">
+        </picture>
+        <div class="slide-mask"></div>
+      </div>
+      <!-- 校园宣传片画面：从宣传片中截取的不同内容高清帧图（替代视频播放，手机与电脑端都能正常轮播显示） -->
+      <div class="slide slide-promo" data-index="3">
+        <picture>
+          <source media="(max-width: 820px)" srcset="assets/images/carousel-promo-1-m.jpg" type="image/jpeg">
+          <img decoding="async" src="assets/images/carousel-promo-1.jpg" width="1920" height="1080" alt="校园宣传片画面：图书馆，弧形屋顶与红砖立面">
+        </picture>
+        <div class="slide-mask"></div>
+      </div>
+      <div class="slide slide-promo" data-index="4">
+        <picture>
+          <source media="(max-width: 820px)" srcset="assets/images/carousel-promo-2-m.jpg" type="image/jpeg">
+          <img decoding="async" src="assets/images/carousel-promo-2.jpg" width="1920" height="1080" alt="校园宣传片画面：宿舍楼">
+        </picture>
+        <div class="slide-mask"></div>
+      </div>
+      <div class="slide slide-promo" data-index="5">
+        <picture>
+          <source media="(max-width: 820px)" srcset="assets/images/carousel-promo-3-m.jpg" type="image/jpeg">
+          <img decoding="async" src="assets/images/carousel-promo-3.jpg" width="1920" height="1080" alt="校园宣传片画面：宿舍区楼群与草坪">
+        </picture>
+        <div class="slide-mask"></div>
+      </div>
+      <div class="slide slide-promo" data-index="6">
+        <picture>
+          <source media="(max-width: 820px)" srcset="assets/images/carousel-promo-4-m.jpg" type="image/jpeg">
+          <img decoding="async" src="assets/images/carousel-promo-4.jpg" width="1920" height="1080" alt="校园宣传片画面：运动场、跑道与球场">
+        </picture>
+        <div class="slide-mask"></div>
+      </div>
+      <div class="slide slide-promo" data-index="7">
+        <picture>
+          <source media="(max-width: 820px)" srcset="assets/images/carousel-promo-5-m.jpg" type="image/jpeg">
+          <img decoding="async" src="assets/images/carousel-promo-5.jpg" width="1920" height="1080" alt="校园宣传片画面：云湖与湖畔图书馆">
+        </picture>
+        <div class="slide-mask"></div>
+      </div>
+      <div class="slide" data-index="8">
+        <picture>
+          <source media="(max-width: 820px)" srcset="assets/images/carousel-gym-m.jpg" type="image/jpeg">
+          <img decoding="async" src="assets/images/carousel-gym.jpg" alt="长沙工业学院体育馆与运动场">
+        </picture>
+        <div class="slide-mask"></div>
+      </div>
+      <div class="slide" data-index="9">
+        <picture>
+          <source media="(max-width: 820px)" srcset="assets/images/carousel-library-inner-m.jpg" type="image/jpeg">
+          <img decoding="async" src="assets/images/carousel-library-inner.jpg" alt="长沙工业学院图书馆中庭">
+        </picture>
+        <div class="slide-mask"></div>
+      </div>
+    </div>
+
+    <div class="osmanthus-rain" id="osmanthusRain" aria-hidden="true"></div>
+
+    <div class="hero-content" id="heroContent">
+      <div class="hero-kicker" id="slideKicker">Changsha Institute of Technology</div>
+      <h1 class="hero-title">长沙工业学院</h1>
+      <p class="hero-subtitle" id="slideCaption">山水为伴，匠心育人</p>
+      <div class="hero-tags">
+        <span>笃志 · 诚朴 · 精工 · 致远</span>
+      </div>
+    </div>
+
+    <div class="video-badge" aria-hidden="true"><span class="play-dot"></span>校园宣传片</div>
+
+    <button class="nav-arrow nav-prev" id="prevBtn" aria-label="上一张">
+      <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>
+    </button>
+    <button class="nav-arrow nav-next" id="nextBtn" aria-label="下一张">
+      <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg>
+    </button>
+
+    <div class="carousel-dots" id="dots" role="tablist" aria-label="轮播导航">
+      <button class="dot is-active" data-index="0" aria-label="第1张：校园全景" aria-selected="true"></button>
+      <button class="dot" data-index="1" aria-label="第2张：图书馆" aria-selected="false"></button>
+      <button class="dot" data-index="2" aria-label="第3张：运动场" aria-selected="false"></button>
+      <button class="dot" data-index="3" aria-label="第4张：宣传片 · 图书馆" aria-selected="false"></button>
+      <button class="dot" data-index="4" aria-label="第5张：宣传片 · 宿舍楼" aria-selected="false"></button>
+      <button class="dot" data-index="5" aria-label="第6张：宣传片 · 宿舍区" aria-selected="false"></button>
+      <button class="dot" data-index="6" aria-label="第7张：宣传片 · 运动场" aria-selected="false"></button>
+      <button class="dot" data-index="7" aria-label="第8张：宣传片 · 云湖" aria-selected="false"></button>
+      <button class="dot" data-index="8" aria-label="第9张：体育馆" aria-selected="false"></button>
+      <button class="dot" data-index="9" aria-label="第10张：图书馆中庭" aria-selected="false"></button>
+    </div>
+
+    <a href="#about" class="scroll-hint" aria-label="向下滚动">
+      <span class="scroll-mouse"><span class="scroll-wheel"></span></span>
+      <span class="scroll-text">向下滚动</span>
+    </a>
+  </section>
+
+  <!-- 学校概况 -->
+  <section class="about" id="about">
+    <!-- 滚动到学校概况时渐显的米黄色背景层（opacity 由 JS 按滚动进度驱动） -->
+    <div class="about-tint about-tint--beige" id="aboutTintBeige" aria-hidden="true"></div>
+    <!-- 滚动到学校生活时渐显的淡绿色背景层（opacity 由 JS 按滚动进度驱动） -->
+    <div class="about-tint" id="aboutTint" aria-hidden="true"></div>
+    <div class="about-zone" id="aboutZone">
+    <div class="about-head">
+      <span class="section-eyebrow">ABOUT CSZY</span>
+      <h2>学校概况</h2>
+      <p class="section-lead">长沙市属应用型公办本科院校，以新工科为主导，多学科交叉融合发展</p>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-photos">
+        <div class="about-photo" id="aboutPhoto" role="button" tabindex="0" aria-label="点击放大查看校门图片" data-full="assets/images/about-gate.jpg" data-caption="长沙工业学院 · 坐落于长沙市望城区">
+          <picture>
+            <source media="(max-width: 820px)" srcset="assets/images/about-gate-m.jpg" type="image/jpeg">
+            <img decoding="async" loading="lazy" src="assets/images/about-gate.jpg" alt="长沙工业学院校门">
+          </picture>
+          <div class="about-photo-caption">长沙工业学院 · 坐落于长沙市望城区</div>
+          <span class="zoom-hint" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg>
+            点击放大
+          </span>
+        </div>
+        <div class="about-photo" role="button" tabindex="0" aria-label="点击放大查看校园景观图片" data-full="assets/images/about-landscape.jpg" data-caption="长沙工业学院 · 勤学笃行，求实创新">
+          <picture>
+            <source media="(max-width: 820px)" srcset="assets/images/about-landscape-m.jpg" type="image/jpeg">
+            <img decoding="async" loading="lazy" src="assets/images/about-landscape.jpg" alt="长沙工业学院校园景观">
+          </picture>
+          <div class="about-photo-caption">长沙工业学院 · 勤学笃行，求实创新</div>
+          <span class="zoom-hint" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg>
+            点击放大
+          </span>
+        </div>
+      </div>
+      <div class="about-text">
+        <p>长沙工业学院是一所<strong>长沙市属应用型公办本科院校</strong>。学校实行由省人民政府与长沙市人民政府共管、以长沙市人民政府为主管理的体制，省教育厅归口管理学校的教育业务工作。<strong>2024 年由湖南师范大学树达学院转设而成</strong>，坐落于长沙市望城区。</p>
+        <p>学校服务国家省市战略，紧密对接长沙市 <strong>17 条新兴及优势产业链</strong>，着力构建以新工科为主导、多学科交叉融合、协调发展的高水平学科专业体系，涵盖工学、管理学、艺术学等多个学科门类。</p>
+        <p>学校致力于建成<strong>特色鲜明、省内一流、国内知名、有一定国际影响力</strong>的高水平应用型本科院校，培养理想信念坚定、理论基础扎实、实践能力突出的高素质专门人才。</p>
+      </div>
+    </div>
+
+    <div class="stats" aria-label="办学数据">
+      <div class="stat">
+        <div class="stat-num">2000<span>亩</span></div>
+        <div class="stat-label">占地面积</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">1<span>所</span></div>
+        <div class="stat-label">应用型本科院校</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">18<span>个</span></div>
+        <div class="stat-label">本科专业</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">343<span>人</span></div>
+        <div class="stat-label">专任教师</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">65<span>万</span></div>
+        <div class="stat-label">纸质图书</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">62<span>个</span></div>
+        <div class="stat-label">实验实训室</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">35<span>个</span></div>
+        <div class="stat-label">校外实习基地</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">3<span>大</span></div>
+        <div class="stat-label">学科门类</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">17<span>条</span></div>
+        <div class="stat-label">对接产业链</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">2024<span>年</span></div>
+        <div class="stat-label">转设成立</div>
+      </div>
+    </div>
+    </div><!-- /about-zone 学校概况 -->
+
+    <div class="section-subhead" id="majors">
+      <span class="section-eyebrow">ABOUT CSZY</span>
+      <h3>专业培育</h3>
+      <p class="section-lead">面向长沙市新兴及优势产业链，以新工科为主导，构建多学科交叉融合的应用型专业体系，培养高素质专门人才</p>
+    </div>
+
+    <div class="majors">
+      <div class="starfield" id="starfield" aria-hidden="true"></div>
+      <div class="meteor-shower" id="meteorShower" aria-hidden="true"></div>
+      <h3 class="majors-title">本科专业<span>学院成立</span></h3>
+      <div class="major-tags">
+        <span class="college-link" id="collegeSoftware" role="button" tabindex="0" aria-label="查看软件工程学院介绍">软件工程学院<i class="college-more">点击查看 ›</i></span>
+        <span class="college-link" id="collegeMech" role="button" tabindex="0" aria-label="查看机电工程学院介绍">机电工程学院<i class="college-more">点击查看 ›</i></span>
+        <span class="college-link" id="collegeElec" role="button" tabindex="0" aria-label="查看电子信息工程学院介绍">电子信息工程学院<i class="college-more">点击查看 ›</i></span>
+        <span class="college-link" id="collegeEm" role="button" tabindex="0" aria-label="查看经济与管理学院介绍">经济与管理学院<i class="college-more">点击查看 ›</i></span>
+        <span class="college-link" id="collegeCs" role="button" tabindex="0" aria-label="查看网络空间安全学院介绍">网络空间安全学院<i class="college-more">点击查看 ›</i></span>
+        <span class="college-link" id="collegeArt" role="button" tabindex="0" aria-label="查看艺术与设计学院介绍">艺术与设计学院<i class="college-more">点击查看 ›</i></span>
+      </div>
+    </div>
+
+    <!-- 实验资源 -->
+    <div class="section-subhead" id="lab">
+      <span class="section-eyebrow">ABOUT CSZY</span>
+      <h3>实验资源</h3>
+      <p class="section-lead">建有虚拟仿真、机器视觉控制、人工智能、机械仿真与分析等实验室实训室 62 个，校外实习基地 35 个</p>
+    </div>
+
+    <div class="lab-gallery">
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/lab-workshop-m.jpg" type="image/jpeg">
+        <img src="assets/images/lab-workshop.jpg" decoding="async" loading="lazy" alt="工程实训车间">
+      </picture>
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/lab-computer-room-m.jpg" type="image/jpeg">
+        <img src="assets/images/lab-computer-room.jpg" decoding="async" loading="lazy" alt="实验机房">
+      </picture>
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/lab-drawing-room-m.jpg" type="image/jpeg">
+        <img src="assets/images/lab-drawing-room.jpg" decoding="async" loading="lazy" alt="绘图室">
+      </picture>
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/lab-pc-room-m.jpg" type="image/jpeg">
+        <img src="assets/images/lab-pc-room.jpg" decoding="async" loading="lazy" alt="计算机实验室">
+      </picture>
+    </div>
+
+    <!-- 学校生活 · 图片陈列 -->
+    <div class="life-gallery" aria-label="校园科技与实训剪影">
+      <figure class="life-gallery-item">
+        <picture>
+          <source media="(max-width: 820px)" srcset="assets/images/life-robot-lab-m.jpg" type="image/jpeg">
+          <img src="assets/images/life-robot-lab.jpg" decoding="async" loading="lazy" alt="机器人实训室">
+        </picture>
+        <figcaption>机器人实训室 · 探索智能边界</figcaption>
+      </figure>
+      <figure class="life-gallery-item">
+        <picture>
+          <source media="(max-width: 820px)" srcset="assets/images/life-robot-arm-m.jpg" type="image/jpeg">
+          <img src="assets/images/life-robot-arm.jpg" decoding="async" loading="lazy" alt="智能机械臂">
+        </picture>
+        <figcaption>智能机械臂 · 触摸科技脉动</figcaption>
+      </figure>
+      <figure class="life-gallery-item">
+        <picture>
+          <source media="(max-width: 820px)" srcset="assets/images/life-campus-model-m.jpg" type="image/jpeg">
+          <img src="assets/images/life-campus-model.jpg" decoding="async" loading="lazy" alt="智慧校园沙盘">
+        </picture>
+        <figcaption>智慧校园沙盘 · 筑梦未来</figcaption>
+      </figure>
+    </div>
+
+    <!-- 学校生活（淡绿色背景随滚动渐变，由 .about-tint 承担；本区域内嵌绿叶雨） -->
+    <div class="life-zone" id="lifeZone">
+      <div class="leaf-rain" id="leafRain" aria-hidden="true"></div>
+      <div class="leaf-rain leaf-rain--front" id="leafRainFront" aria-hidden="true"></div>
+    <div class="section-subhead" id="life">
+      <span class="section-eyebrow">ABOUT CSZY</span>
+      <h3>学校生活</h3>
+      <p class="section-lead">在课堂之外，遇见更丰盈的自己（示意文案，待替换为学校生活介绍）</p>
+    </div>
+
+    <div class="life-grid">
+      <div class="life-card">
+        <div class="life-cover" id="youthOpen" role="button" tabindex="0" aria-label="查看跃动的青春图集">
+          <picture>
+            <source media="(max-width: 820px)" srcset="assets/images/youth/youth-cover-m.jpg" type="image/jpeg">
+            <img src="assets/images/youth/youth-cover.jpg" decoding="async" loading="lazy" alt="跃动的青春">
+          </picture>
+          <span class="life-cover-badge">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+            查看图集 · 10 张
+          </span>
+        </div>
+        <div class="life-card-body">
+          <span class="life-card-tag">活力</span>
+          <h4>跃动的青春</h4>
+          <p>运动场上挥洒汗水，在奔跑与协作中强健体魄</p>
+        </div>
+      </div>
+      <div class="life-card">
+        <div class="book-carousel" id="bookCarousel" role="region" aria-label="书香的日常图片轮播">
+          <div class="book-slides">
+            <div class="book-slide is-active" data-full="assets/images/book/book-01.jpg" role="button" tabindex="0" aria-label="图书馆中庭">
+              <picture>
+                <source media="(max-width: 820px)" srcset="assets/images/book/book-01-m.jpg" type="image/jpeg">
+                <img src="assets/images/book/book-01.jpg" decoding="async" loading="lazy" alt="图书馆中庭">
+              </picture>
+            </div>
+            <div class="book-slide" data-full="assets/images/book/book-02.jpg" role="button" tabindex="0" aria-label="靠窗自习区">
+              <picture>
+                <source media="(max-width: 820px)" srcset="assets/images/book/book-02-m.jpg" type="image/jpeg">
+                <img src="assets/images/book/book-02.jpg" decoding="async" loading="lazy" alt="靠窗自习区">
+              </picture>
+            </div>
+            <div class="book-slide" data-full="assets/images/book/book-03.jpg" role="button" tabindex="0" aria-label="自习阅览大厅">
+              <picture>
+                <source media="(max-width: 820px)" srcset="assets/images/book/book-03-m.jpg" type="image/jpeg">
+                <img src="assets/images/book/book-03.jpg" decoding="async" loading="lazy" alt="自习阅览大厅">
+              </picture>
+            </div>
+            <div class="book-slide" data-full="assets/images/book/book-04.jpg" role="button" tabindex="0" aria-label="专注学习">
+              <picture>
+                <source media="(max-width: 820px)" srcset="assets/images/book/book-04-m.jpg" type="image/jpeg">
+                <img src="assets/images/book/book-04.jpg" decoding="async" loading="lazy" alt="专注学习">
+              </picture>
+            </div>
+            <div class="book-slide is-portrait" data-full="assets/images/book/book-05.jpg" role="button" tabindex="0" aria-label="休闲阅读区">
+              <div class="book-blur" data-bg="assets/images/book/book-05.jpg" data-bg-m="assets/images/book/book-05-m.jpg"></div>
+              <picture>
+                <source media="(max-width: 820px)" srcset="assets/images/book/book-05-m.jpg" type="image/jpeg">
+                <img src="assets/images/book/book-05.jpg" decoding="async" loading="lazy" class="portrait" alt="休闲阅读区">
+              </picture>
+            </div>
+            <div class="book-slide is-portrait" data-full="assets/images/book/book-06.jpg" role="button" tabindex="0" aria-label="书架阅览区">
+              <div class="book-blur" data-bg="assets/images/book/book-06.jpg" data-bg-m="assets/images/book/book-06-m.jpg"></div>
+              <picture>
+                <source media="(max-width: 820px)" srcset="assets/images/book/book-06-m.jpg" type="image/jpeg">
+                <img src="assets/images/book/book-06.jpg" decoding="async" loading="lazy" class="portrait" alt="书架阅览区">
+              </picture>
+            </div>
+            <div class="book-slide is-portrait" data-full="assets/images/book/book-07.jpg" role="button" tabindex="0" aria-label="木质书架阅览区">
+              <div class="book-blur" data-bg="assets/images/book/book-07.jpg" data-bg-m="assets/images/book/book-07-m.jpg"></div>
+              <picture>
+                <source media="(max-width: 820px)" srcset="assets/images/book/book-07-m.jpg" type="image/jpeg">
+                <img src="assets/images/book/book-07.jpg" decoding="async" loading="lazy" class="portrait" alt="木质书架阅览区">
+              </picture>
+            </div>
+            <div class="book-slide is-portrait" data-full="assets/images/book/book-08.jpg" role="button" tabindex="0" aria-label="阳光书廊">
+              <div class="book-blur" data-bg="assets/images/book/book-08.jpg" data-bg-m="assets/images/book/book-08-m.jpg"></div>
+              <picture>
+                <source media="(max-width: 820px)" srcset="assets/images/book/book-08-m.jpg" type="image/jpeg">
+                <img src="assets/images/book/book-08.jpg" decoding="async" loading="lazy" class="portrait" alt="阳光书廊">
+              </picture>
+            </div>
+            <div class="book-slide is-portrait" data-full="assets/images/book/book-09.jpg" role="button" tabindex="0" aria-label="图书馆中庭穹顶">
+              <div class="book-blur" data-bg="assets/images/book/book-09.jpg" data-bg-m="assets/images/book/book-09-m.jpg"></div>
+              <picture>
+                <source media="(max-width: 820px)" srcset="assets/images/book/book-09-m.jpg" type="image/jpeg">
+                <img src="assets/images/book/book-09.jpg" decoding="async" loading="lazy" class="portrait" alt="图书馆中庭穹顶">
+              </picture>
+            </div>
+          </div>
+          <button class="book-arrow book-prev" id="bookPrev" aria-label="上一张">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>
+          </button>
+          <button class="book-arrow book-next" id="bookNext" aria-label="下一张">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg>
+          </button>
+          <div class="book-dots" id="bookDots" aria-hidden="true"></div>
+        </div>
+        <div class="life-card-body">
+          <span class="life-card-tag">笃学</span>
+          <h4>书香的日常</h4>
+          <p>在中庭静享阅读，让思考在书页之间生长（示意）</p>
+        </div>
+      </div>
+      <div class="life-card">
+        <div class="book-carousel" id="sceneryCarousel" role="region" aria-label="山水里的校园图片轮播">
+          <div class="book-slides">
+            <div class="book-slide is-active" data-full="assets/images/scenery/scenery-01.jpg" role="button" tabindex="0" aria-label="校园全景航拍">
+              <picture>
+                <source media="(max-width: 820px)" srcset="assets/images/scenery/scenery-01-m.jpg" type="image/jpeg">
+                <img src="assets/images/scenery/scenery-01.jpg" decoding="async" loading="lazy" alt="校园全景航拍">
+              </picture>
+            </div>
+            <div class="book-slide is-portrait" data-full="assets/images/scenery/scenery-02.jpg" role="button" tabindex="0" aria-label="石阶晨光">
+              <div class="book-blur" data-bg="assets/images/scenery/scenery-02.jpg" data-bg-m="assets/images/scenery/scenery-02-m.jpg"></div>
+              <picture>
+                <source media="(max-width: 820px)" srcset="assets/images/scenery/scenery-02-m.jpg" type="image/jpeg">
+                <img src="assets/images/scenery/scenery-02.jpg" decoding="async" loading="lazy" class="portrait" alt="石阶晨光">
+              </picture>
+            </div>
+            <div class="book-slide is-portrait" data-full="assets/images/scenery/scenery-03.jpg" role="button" tabindex="0" aria-label="校园步道与教学楼">
+              <div class="book-blur" data-bg="assets/images/scenery/scenery-03.jpg" data-bg-m="assets/images/scenery/scenery-03-m.jpg"></div>
+              <picture>
+                <source media="(max-width: 820px)" srcset="assets/images/scenery/scenery-03-m.jpg" type="image/jpeg">
+                <img src="assets/images/scenery/scenery-03.jpg" decoding="async" loading="lazy" class="portrait" alt="校园步道与教学楼">
+              </picture>
+            </div>
+            <div class="book-slide is-portrait" data-full="assets/images/scenery/scenery-04.jpg" role="button" tabindex="0" aria-label="操场边的林荫道">
+              <div class="book-blur" data-bg="assets/images/scenery/scenery-04.jpg" data-bg-m="assets/images/scenery/scenery-04-m.jpg"></div>
+              <picture>
+                <source media="(max-width: 820px)" srcset="assets/images/scenery/scenery-04-m.jpg" type="image/jpeg">
+                <img src="assets/images/scenery/scenery-04.jpg" decoding="async" loading="lazy" class="portrait" alt="操场边的林荫道">
+              </picture>
+            </div>
+            <div class="book-slide" data-full="assets/images/scenery/scenery-05.jpg" role="button" tabindex="0" aria-label="晚霞与校园旗杆">
+              <picture>
+                <source media="(max-width: 820px)" srcset="assets/images/scenery/scenery-05-m.jpg" type="image/jpeg">
+                <img src="assets/images/scenery/scenery-05.jpg" decoding="async" loading="lazy" alt="晚霞与校园旗杆">
+              </picture>
+            </div>
+            <div class="book-slide" data-full="assets/images/scenery/scenery-06.jpg" role="button" tabindex="0" aria-label="运动场航拍">
+              <picture>
+                <source media="(max-width: 820px)" srcset="assets/images/scenery/scenery-06-m.jpg" type="image/jpeg">
+                <img src="assets/images/scenery/scenery-06.jpg" decoding="async" loading="lazy" alt="运动场航拍">
+              </picture>
+            </div>
+            <div class="book-slide" data-full="assets/images/scenery/scenery-07.jpg" role="button" tabindex="0" aria-label="校园航拍鸟瞰">
+              <picture>
+                <source media="(max-width: 820px)" srcset="assets/images/scenery/scenery-07-m.jpg" type="image/jpeg">
+                <img src="assets/images/scenery/scenery-07.jpg" decoding="async" loading="lazy" alt="校园航拍鸟瞰">
+              </picture>
+            </div>
+            <div class="book-slide is-portrait" data-full="assets/images/scenery/scenery-08.jpg" role="button" tabindex="0" aria-label="晚霞中的校园建筑">
+              <div class="book-blur" data-bg="assets/images/scenery/scenery-08.jpg" data-bg-m="assets/images/scenery/scenery-08-m.jpg"></div>
+              <picture>
+                <source media="(max-width: 820px)" srcset="assets/images/scenery/scenery-08-m.jpg" type="image/jpeg">
+                <img src="assets/images/scenery/scenery-08.jpg" decoding="async" loading="lazy" class="portrait" alt="晚霞中的校园建筑">
+              </picture>
+            </div>
+            <div class="book-slide" data-full="assets/images/scenery/scenery-09.jpg" role="button" tabindex="0" aria-label="田径场全景">
+              <picture>
+                <source media="(max-width: 820px)" srcset="assets/images/scenery/scenery-09-m.jpg" type="image/jpeg">
+                <img src="assets/images/scenery/scenery-09.jpg" decoding="async" loading="lazy" alt="田径场全景">
+              </picture>
+            </div>
+            <div class="book-slide" data-full="assets/images/scenery/scenery-10.jpg" role="button" tabindex="0" aria-label="书法教室">
+              <picture>
+                <source media="(max-width: 820px)" srcset="assets/images/scenery/scenery-10-m.jpg" type="image/jpeg">
+                <img src="assets/images/scenery/scenery-10.jpg" decoding="async" loading="lazy" alt="书法教室：木质条顶与书案笔墨" width="1280" height="853">
+              </picture>
+            </div>
+            <div class="book-slide" data-full="assets/images/scenery/scenery-11.jpg" role="button" tabindex="0" aria-label="体育馆">
+              <picture>
+                <source media="(max-width: 820px)" srcset="assets/images/scenery/scenery-11-m.jpg" type="image/jpeg">
+                <img src="assets/images/scenery/scenery-11.jpg" decoding="async" loading="lazy" alt="体育馆：篮球场与阶梯看台" width="1280" height="828">
+              </picture>
+            </div>
+          </div>
+          <button class="book-arrow book-prev" id="sceneryPrev" aria-label="上一张">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>
+          </button>
+          <button class="book-arrow book-next" id="sceneryNext" aria-label="下一张">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg>
+          </button>
+          <div class="book-dots" id="sceneryDots" aria-hidden="true"></div>
+        </div>
+        <div class="life-card-body">
+          <span class="life-card-tag">栖居</span>
+          <h4>山水里的校园</h4>
+          <p>于湖光山色间求学，把青春安放在这片土地（示意）</p>
+        </div>
+      </div>
+    </div>
+    </div>
+
+    <!-- 滚动到学校特色时渐显的浅粉色背景层 -->
+    <div class="about-tint about-tint--pink" id="aboutTintPink" aria-hidden="true"></div>
+    <!-- 滚动到竞赛证书 / 招生动态时自动切换的深紫色背景层 -->
+    <div class="about-tint about-tint--purple" id="aboutTintPurple" aria-hidden="true"></div>
+    <!-- 学校特色（浅粉色背景随滚动渐变，背景嵌入樱花雨） -->
+    <div class="feature-zone" id="featureZone">
+      <div class="sakura-rain" id="sakuraRain" aria-hidden="true"></div>
+    <!-- 学校特色 -->
+    <div class="section-subhead" id="features">
+      <span class="section-eyebrow">CAMPUS FEATURES</span>
+      <h3>学校特色</h3>
+      <p class="section-lead">一方教室，一餐烟火，皆是青春日常</p>
+    </div>
+
+    <!-- 学校特色 · 宣传片卡片 -->
+    <div class="life-card feature-video-card">
+      <div class="feature-video-wrap">
+        <video class="feature-video" id="featureVideo" controls playsinline webkit-playsinline x5-playsinline x5-video-player-type="h5" preload="metadata" poster="assets/images/promo-poster.jpg" src="assets/video/school-promo.mp4" aria-label="长沙工业学院宣传片">
+          您的浏览器不支持视频播放。
+        </video>
+        <button class="fv-fs-hotspot" id="fvExpand" type="button" aria-label="放大观看宣传片" title="放大观看"></button>
+        <div class="fv-fallback" id="fvFallback" hidden>
+          <p class="fv-fallback-title">当前浏览器未能播放本地视频</p>
+          <p class="fv-fallback-desc">手机直接打开本地网页时，部分浏览器会拦截视频文件。可点击重新加载，或改用系统播放器观看。</p>
+          <div class="fv-fallback-actions">
+            <button type="button" class="fv-fallback-btn is-primary" id="fvRetry">重新加载</button>
+            <a class="fv-fallback-btn" id="fvOpen" href="assets/video/school-promo.mp4" target="_blank" rel="noopener">用系统播放器打开</a>
+          </div>
+        </div>
+      </div>
+      <div class="life-card-body">
+        <span class="life-card-tag">映像</span>
+        <h4>长沙工业学院宣传片</h4>
+        <p>六分半钟，看见校园的日常与青春</p>
+      </div>
+    </div>
+    <p class="feature-video-desc">这段宣传片走进长沙工业学院的校园日常：从校门、教学楼到实训室、图书馆与运动场，记录学校立足长沙、面向产业的应用型办学特色，也展现学子们笃志、诚朴、精工、致远的青春风采。</p>
+
+    <div class="feature-collage-list" id="featureGallery" aria-label="学校特色拼图展示">
+      <!-- 食堂 3 图 + 宿舍 3 图，共 6 图拼成一张 -->
+      <figure class="feature-collage-card">
+        <div class="feature-collage-media" data-full="assets/images/features/life-collage-01.jpg" role="button" tabindex="0" aria-label="食堂与宿舍六图拼图，点击放大查看">
+          <picture>
+            <source media="(max-width: 820px)" srcset="assets/images/features/life-collage-01-m.jpg" type="image/jpeg">
+            <img src="assets/images/features/life-collage-01.jpg" decoding="async" alt="学校食堂与宿舍六图拼图：食堂菜品、打饭窗口、用餐区，以及宿舍全景、上床下桌书桌、洗漱台" loading="lazy" width="1284" height="1448">
+          </picture>
+          <span class="feature-collage-badge">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg>
+            点击放大
+          </span>
+        </div>
+        <figcaption class="feature-collage-body">
+          <span class="life-card-tag">食宿</span>
+          <h4>一餐一宿，皆是安心</h4>
+          <p>窗口里色泽诱人的菜品与明亮宽敞的用餐区，承载着每天最踏实的烟火气；回到宿舍，上床下桌的独立书桌与整洁的洗漱台，又把休息与自学的角落安排得井井有条。</p>
+        </figcaption>
+      </figure>
+      <!-- 运动场馆 3 图 + 教室/报告厅/校园步道 3 图，共 6 图拼成一张 -->
+      <figure class="feature-collage-card">
+        <div class="feature-collage-media" data-full="assets/images/features/campus-collage-02.jpg" role="button" tabindex="0" aria-label="运动场馆、教室与校园步道六图拼图，点击放大查看">
+          <picture>
+            <source media="(max-width: 820px)" srcset="assets/images/features/campus-collage-02-m.jpg" type="image/jpeg">
+            <img src="assets/images/features/campus-collage-02.jpg" decoding="async" alt="校园六图拼图：乒乓球室、室内篮球馆、室外运动场、阶梯教室、报告厅与校园步道" loading="lazy" width="1284" height="1448">
+          </picture>
+          <span class="feature-collage-badge">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg>
+            点击放大
+          </span>
+        </div>
+        <figcaption class="feature-collage-body">
+          <span class="life-card-tag">文体</span>
+          <h4>动有场馆，学有讲堂</h4>
+          <p>乒乓球室、室内篮球馆与室外运动场，让课后的汗水有处挥洒；阶梯教室里整齐的课桌、报告厅里成排的红椅，还有通往教学楼的校园步道，记录着求知路上的每一个日常。</p>
+        </figcaption>
+      </figure>
+      <!-- 金桂/丹桂 2 图 + 月季 4 图，共 6 图拼成一张 -->
+      <figure class="feature-collage-card">
+        <div class="feature-collage-media" data-full="assets/images/features/garden-collage-03.jpg" role="button" tabindex="0" aria-label="金桂、丹桂与月季六图拼图，点击放大查看">
+          <picture>
+            <source media="(max-width: 820px)" srcset="assets/images/features/garden-collage-03-m.jpg" type="image/jpeg">
+            <img src="assets/images/features/garden-collage-03.jpg" decoding="async" alt="校园花卉六图拼图：白墙前的金桂、蓝天下的丹桂，以及草地边和绿叶间的粉色、红色月季" loading="lazy" width="1328" height="1124">
+          </picture>
+          <span class="feature-collage-badge">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg>
+            点击放大
+          </span>
+        </div>
+        <figcaption class="feature-collage-body">
+          <span class="life-card-tag">花木</span>
+          <h4>一园花开，四季有香</h4>
+          <p>秋风起时，金桂与丹桂次第绽放，香气漫过白墙与晴空；月季则从春到秋常开不败，粉的温柔、红的热烈，把教学楼旁与操场边的路装点得生机盎然。</p>
+        </figcaption>
+      </figure>
+      <!-- 期末周：图书馆自习 4 图 + 机房/网课复习 2 图，共 6 图拼成一张 -->
+      <figure class="feature-collage-card">
+        <div class="feature-collage-media" data-full="assets/images/features/exam-collage-04.jpg" role="button" tabindex="0" aria-label="期末周学生复习六图拼图，点击放大查看">
+          <picture>
+            <source media="(max-width: 820px)" srcset="assets/images/features/exam-collage-04-m.jpg" type="image/jpeg">
+            <img src="assets/images/features/exam-collage-04.jpg" decoding="async" alt="期末周六图拼图：图书馆书架间与阅览区伏案自习的学生、隔断内一起复习的同学、摆满笔记本电脑的自习区、机房电脑前推导公式的男生，以及戴耳机看网课记笔记的女生" loading="lazy" width="1284" height="1448">
+          </picture>
+          <span class="feature-collage-badge">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg>
+            点击放大
+          </span>
+        </div>
+        <figcaption class="feature-collage-body">
+          <span class="life-card-tag">期末</span>
+          <h4>灯火里的期末周</h4>
+          <p>期末周的图书馆座无虚席，书架间、隔断后都是低头复习的身影：有人摊开笔记整理错题，有人对着电脑屏幕推导公式，有人戴着耳机看网课、逐字记下重点，安静之中满是认真。</p>
+        </figcaption>
+      </figure>
+    </div>
+    </div><!-- /feature-zone -->
+
+    <!-- 竞赛证书 + 招生动态：滑到这里时背景自动切换为深紫色（文字与背景同步变色） -->
+    <div class="purple-zone">
+    <!-- 竞赛证书 -->
+    <div class="section-subhead" id="competition">
+      <span class="section-eyebrow">AWARDS &amp; CERTIFICATES</span>
+      <h3>竞赛证书</h3>
+      <p class="section-lead">以赛促学、以赛促练，每一张证书背后，都是课堂所学在真实赛题中的一次检验，也是专业本领不断打磨的见证。这里收录了长工人们常参与的学科、技能与创新创业赛事，点击赛事名称即可前往对应官网或通知页面。</p>
+    </div>
+
+    <div class="life-grid info-grid contest-grid" aria-label="竞赛证书 · 可点击赛事列表">
+      <div class="life-card info-card">
+        <div class="life-card-body">
+          <span class="life-card-tag">学科</span>
+          <h4>学科竞赛</h4>
+          <p class="contest-tip">点击赛事名称，直达官网 / 通知页</p>
+          <ul class="contest-list">
+            <li><a class="contest-link" href="https://jsjds.blcu.edu.cn/" target="_blank" rel="noopener noreferrer" title="前往中国大学生计算机设计大赛官网"><span class="contest-idx" aria-hidden="true">01</span><span class="contest-name">中国大学生计算机设计大赛（4C）</span><svg class="contest-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li>
+            <li><a class="contest-link" href="http://www.china-cssc.org/" target="_blank" rel="noopener noreferrer" title="前往全国大学生市场调查与分析大赛官网"><span class="contest-idx" aria-hidden="true">02</span><span class="contest-name">全国大学生市场调查与分析大赛</span><svg class="contest-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li>
+            <li><a class="contest-link" href="https://www.cubec.org.cn/" target="_blank" rel="noopener noreferrer" title="前往全国高校商业精英挑战赛官网"><span class="contest-idx" aria-hidden="true">03</span><span class="contest-name">商业精英挑战赛</span><svg class="contest-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li>
+            <li><a class="contest-link" href="https://cet-bm.neea.edu.cn/" target="_blank" rel="noopener noreferrer" title="前往全国大学英语四、六级考试报名网"><span class="contest-idx" aria-hidden="true">04</span><span class="contest-name">英语四六级（CET-4 / CET-6）</span><svg class="contest-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li>
+            <li><a class="contest-link" href="https://www.sflep.com/" target="_blank" rel="noopener noreferrer" title="前往上海外语教育出版社（词达人平台）官网"><span class="contest-idx" aria-hidden="true">05</span><span class="contest-name">“词达人”英语词汇大赛</span><svg class="contest-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li>
+            <li><a class="contest-link" href="https://www.ncevc.com/" target="_blank" rel="noopener noreferrer" title="前往全国大学生英语词汇竞赛官网"><span class="contest-idx" aria-hidden="true">06</span><span class="contest-name">全国大学生英语词汇大赛</span><svg class="contest-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="life-card info-card">
+        <div class="life-card-body">
+          <span class="life-card-tag">技能</span>
+          <h4>技能竞赛</h4>
+          <p class="contest-tip">点击赛事名称，直达官网 / 通知页</p>
+          <ul class="contest-list">
+            <li><a class="contest-link" href="https://dasai.lanqiao.cn/" target="_blank" rel="noopener noreferrer" title="前往蓝桥杯全国软件和信息技术专业人才大赛官网"><span class="contest-idx" aria-hidden="true">01</span><span class="contest-name">蓝桥杯（全国软件和信息技术专业人才大赛）</span><svg class="contest-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li>
+            <li><a class="contest-link" href="https://www.ruankao.org.cn/" target="_blank" rel="noopener noreferrer" title="前往中国计算机技术职业资格网（软考）"><span class="contest-idx" aria-hidden="true">02</span><span class="contest-name">软考（计算机技术与软件专业技术资格考试）</span><svg class="contest-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li>
+            <li><a class="contest-link" href="https://www.caairobot.com/" target="_blank" rel="noopener noreferrer" title="前往中国机器人及人工智能大赛官网"><span class="contest-idx" aria-hidden="true">03</span><span class="contest-name">中国机器人及人工智能大赛</span><svg class="contest-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li>
+            <li><a class="contest-link" href="https://www.ccsut.edu.cn/html/50/20241024/335.html" target="_blank" rel="noopener noreferrer" title="查看长沙工业学院“1024 程序员系列活动”通知"><span class="contest-idx" aria-hidden="true">04</span><span class="contest-name">“1024·程序员”系列赛项</span><svg class="contest-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li>
+            <li><a class="contest-link" href="https://ncre-bm.neea.cn/" target="_blank" rel="noopener noreferrer" title="前往全国计算机等级考试报名网"><span class="contest-idx" aria-hidden="true">05</span><span class="contest-name">全国计算机二级考试</span><svg class="contest-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="life-card info-card">
+        <div class="life-card-body">
+          <span class="life-card-tag">双创</span>
+          <h4>创新创业</h4>
+          <p class="contest-tip">点击赛事名称，直达官网 / 通知页</p>
+          <ul class="contest-list">
+            <li><a class="contest-link" href="https://www.tiaozhanbei.net/" target="_blank" rel="noopener noreferrer" title="前往“挑战杯”官网"><span class="contest-idx" aria-hidden="true">01</span><span class="contest-name">“挑战杯”（全国大学生课外学术科技作品竞赛／创业计划竞赛）</span><svg class="contest-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li>
+            <li><a class="contest-link" href="https://gjcxcy.bjtu.edu.cn/" target="_blank" rel="noopener noreferrer" title="前往国家级大学生创新创业训练计划平台"><span class="contest-idx" aria-hidden="true">02</span><span class="contest-name">大学生创新创业训练计划项目立项（大创）</span><svg class="contest-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li>
+            <li><a class="contest-link" href="http://www.3chuang.net/" target="_blank" rel="noopener noreferrer" title="前往全国大学生电子商务“三创赛”官网"><span class="contest-idx" aria-hidden="true">03</span><span class="contest-name">全国大学生电子商务“创新、创意及创业”挑战赛（三创赛）</span><svg class="contest-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li>
+            <li><a class="contest-link" href="https://zgs.chsi.com.cn/" target="_blank" rel="noopener noreferrer" title="前往全国大学生职业规划大赛平台"><span class="contest-idx" aria-hidden="true">04</span><span class="contest-name">大学生创新职业规划大赛</span><svg class="contest-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li>
+            <li><a class="contest-link" href="https://www.ccsut.edu.cn/html/50/20251205/1431.html" target="_blank" rel="noopener noreferrer" title="查看长沙工业学院“金种子杯”大学生创业大赛相关通知"><span class="contest-idx" aria-hidden="true">05</span><span class="contest-name">“金种子”项目</span><svg class="contest-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- 招生动态 -->
+    <div class="section-subhead" id="admissions">
+      <span class="section-eyebrow">ADMISSIONS</span>
+      <h3>招生动态</h3>
+      <p class="section-lead">这里汇总了学校 2024—2025 年招生录取情况与 2026 年录取控制分数线、投档情况，点击图片可放大查看，帮助考生与家长了解长沙工业学院的报考信息。</p>
+    </div>
+
+    <div class="admit-gallery" aria-label="招生动态：2024—2025 与 2026 年录取信息">
+      <div class="admit-banner admit-anim" id="admitAnim" role="img" aria-label="长沙工业学院校徽、校名与英文名称从左到右展开的动画">
+        <div class="welcome-lockup">
+          <img decoding="async" loading="lazy" class="welcome-emblem" src="assets/images/admissions/welcome-emblem.png" width="175" height="180" alt="" aria-hidden="true" draggable="false">
+          <div class="welcome-words">
+            <img decoding="async" loading="lazy" class="welcome-cn" src="assets/images/admissions/welcome-word.png" width="491" height="100" alt="" aria-hidden="true" draggable="false">
+            <img decoding="async" loading="lazy" class="welcome-en" src="assets/images/admissions/welcome-english.png" width="464" height="31" alt="" aria-hidden="true" draggable="false">
+          </div>
+        </div>
+      </div>
+
+      <div class="admit-group">
+        <div class="admit-group-head">
+          <h4>2024—2025</h4>
+          <span>录取情况 · 招生计划</span>
+        </div>
+        <div class="admit-thumbs">
+        <figure class="feature-collage-media admit-shot is-s2" data-full="assets/images/admissions/admit-2425-01.jpg" role="button" tabindex="0" aria-label="2024—2025 年各专业录取情况表，点击放大查看">
+          <picture>
+            <source media="(max-width: 820px)" srcset="assets/images/admissions/admit-2425-01-m.jpg" type="image/jpeg">
+            <img src="assets/images/admissions/admit-2425-01.jpg" decoding="async" alt="2024—2025 年各专业录取情况表：物理类、历史类、艺术类各专业的计划数，以及 2024、2025 年的分数线与位次" loading="lazy" width="1181" height="1818">
+          </picture>
+          <span class="admit-badge" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg></span>
+        </figure>
+        <figure class="feature-collage-media admit-shot is-s2" data-full="assets/images/admissions/admit-2425-03.jpg" role="button" tabindex="0" aria-label="普通类首选物理招生计划表，点击放大查看">
+          <img decoding="async" src="assets/images/admissions/admit-2425-03.jpg" alt="湖南省普通类（首选物理）招生计划表：第 103 至 109 专业组各专业的学制、计划数与收费标准" loading="lazy" width="703" height="1043">
+          <span class="admit-badge" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg></span>
+        </figure>
+        <figure class="feature-collage-media admit-shot is-s2" data-full="assets/images/admissions/admit-2425-02.jpg" role="button" tabindex="0" aria-label="分省分专业录取分数表，点击放大查看">
+          <picture>
+            <source media="(max-width: 820px)" srcset="assets/images/admissions/admit-2425-02-m.jpg" type="image/jpeg">
+            <img src="assets/images/admissions/admit-2425-02.jpg" decoding="async" alt="分省分专业录取分数表：电子商务、金融学、会计学、电子信息工程等专业在山西、福建、广东、广西、海南、四川、贵州、云南、西藏的录取分数" loading="lazy" width="1181" height="1112">
+          </picture>
+          <span class="admit-badge" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg></span>
+        </figure>
+        <figure class="feature-collage-media admit-shot is-s3" data-full="assets/images/admissions/admit-2425-04.jpg" role="button" tabindex="0" aria-label="普通类首选历史招生计划表，点击放大查看">
+          <img decoding="async" src="assets/images/admissions/admit-2425-04.jpg" alt="湖南省普通类（首选历史）招生计划表：第 102 专业组金融学、会计学、电子商务的学制、计划数与收费标准" loading="lazy" width="699" height="394">
+          <span class="admit-badge" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg></span>
+        </figure>
+        <figure class="feature-collage-media admit-shot is-s3 is-full-m" data-full="assets/images/admissions/admit-2425-05.jpg" role="button" tabindex="0" aria-label="艺术类本科提前批招生计划表，点击放大查看">
+          <img decoding="async" src="assets/images/admissions/admit-2425-05.jpg" alt="湖南省艺术类本科提前批招生计划表：第 101 专业组艺术设计学、视觉传达设计的学制、计划数与收费标准" loading="lazy" width="731" height="329">
+          <span class="admit-badge" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg></span>
+        </figure>
+        </div>
+      </div>
+
+      <div class="admit-group">
+        <div class="admit-group-head">
+          <h4>2026</h4>
+          <span>录取控制分数线 · 投档情况</span>
+        </div>
+        <div class="admit-thumbs">
+        <figure class="feature-collage-media admit-shot is-s3" data-full="assets/images/admissions/admit-2026-01.jpg" role="button" tabindex="0" aria-label="2026 年录取控制分数线表，点击放大查看">
+          <img decoding="async" src="assets/images/admissions/admit-2026-01.jpg" alt="湖南省普通高校招生录取控制分数线表：历史类、物理类普通类与体育类的本科、高职专科分数线及备注说明" loading="lazy" width="796" height="667">
+          <span class="admit-badge" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg></span>
+        </figure>
+        <figure class="feature-collage-media admit-shot is-s3" data-full="assets/images/admissions/admit-2026-02.jpg" role="button" tabindex="0" aria-label="2026 年各专业组投档分数线及位次表，点击放大查看">
+          <img decoding="async" src="assets/images/admissions/admit-2026-02.jpg" alt="各专业组投档分数线及位次表：艺术类提前批、历史类第 102 组，物理类第 103 至 109 组的计划数、最高分及位次、投档最低分及位次" loading="lazy" width="824" height="547">
+          <span class="admit-badge" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg></span>
+        </figure>
+        </div>
+      </div>
+      <div class="admit-banner admit-photo">
+        <img decoding="async" class="admit-photo-el" src="assets/images/admissions/admit-welcome.png?v=mot1" width="554" height="545" alt="笃志诚朴 精工致远 · 欢迎报考长沙工业学院" loading="lazy">
+      </div>
+    </div>
+    </div><!-- /purple-zone -->
+
+    <!-- 企业合作 -->
+    <div class="section-subhead" id="cooperation">
+      <span class="section-eyebrow">INDUSTRY COOPERATION</span>
+      <h3>企业合作</h3>
+      <p class="section-lead">积极促进校地深度融合，与湖南省湘江新区（长沙高新区）等 5 家国家级园区，华为技术有限公司等 35 家企业签订校企合作协议。</p>
+    </div>
+
+    <div class="coop-gallery" id="coopGallery" aria-label="企业合作图片">
+      <figure class="coop-item">
+        <div class="feature-collage-media" data-full="assets/images/cooperation/coop-partners.jpg" role="button" tabindex="0" aria-label="政校企合作单位，点击放大查看">
+          <img decoding="async" src="assets/images/cooperation/coop-partners.jpg" alt="政校企合作单位：湖南省湘江新区（长沙高新区）管委会、华为技术有限公司、三一重工、蓝思科技、麒麟软件等园区与企业标识" loading="lazy" width="1080" height="1246">
+          <span class="feature-collage-badge">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg>
+            点击放大
+          </span>
+        </div>
+      </figure>
+      <figure class="coop-item">
+        <div class="feature-collage-media" data-full="assets/images/cooperation/coop-events.jpg" role="button" tabindex="0" aria-label="校企合作活动集锦，点击放大查看">
+          <picture>
+            <source media="(max-width: 820px)" srcset="assets/images/cooperation/coop-events-m.jpg" type="image/jpeg">
+            <img src="assets/images/cooperation/coop-events.jpg" decoding="async" alt="校企合作活动集锦：与望城经济技术开发区、华为技术有限公司签约，与奇安信集团交流合作，调研蓝思科技，产教融合交流会，产业导师聘任仪式，获批麒麟工坊实训基地共建单位，举行 1024 程序员活动" loading="lazy" width="1080" height="1154">
+          </picture>
+          <span class="feature-collage-badge">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg>
+            点击放大
+          </span>
+        </div>
+      </figure>
+    </div>
+
+    <!-- 长工人的一天 -->
+    <div class="section-subhead day-head" id="day">
+      <span class="day-head-kicker">CAMPUS DIARY · 24 HOURS</span>
+      <h3>长工人的一天<span class="day-head-dot" aria-hidden="true">.</span></h3>
+    </div>
+
+    <!-- 长工人的一天 · 标题下方手绘校门插画 -->
+    <figure class="day-signature">
+      <img decoding="async" src="assets/images/day-signature.png" width="1111" height="191" alt="长沙工业学院校门手绘水彩插画，两侧题写校训“笃志诚朴、精工致远”" loading="lazy">
+    </figure>
+
+    <div class="day-timeline" aria-label="长工人的一天：从清晨到夜晚的校园作息">
+      <ol class="day-track">
+        <li class="day-item" style="--node:#b87b20">
+          <span class="day-node" aria-hidden="true"></span>
+          <div class="day-body">
+            <p class="day-when"><span class="day-time">清晨 8:00</span><span class="day-sep">·</span><strong>赶往教室</strong></p>
+            <p class="day-desc">早八的铃声还没响，校道上已满是脚步匆匆的身影，抱着书本奔向第一堂课。</p>
+          </div>
+        </li>
+        <li class="day-item" style="--node:#3a7fc4">
+          <span class="day-node" aria-hidden="true"></span>
+          <div class="day-body">
+            <p class="day-when"><span class="day-time">上午 10:00</span><span class="day-sep">·</span><strong>图书馆</strong></p>
+            <p class="day-desc">阳光斜斜落进阅览室的窗，翻页声与笔尖的沙沙声，把上午的时光读得很慢。</p>
+          </div>
+        </li>
+        <li class="day-item" style="--node:#c96f2f">
+          <span class="day-node" aria-hidden="true"></span>
+          <div class="day-body">
+            <p class="day-when"><span class="day-time">中午 12:00</span><span class="day-sep">·</span><strong>赶往食堂</strong></p>
+            <p class="day-desc">下课铃一响，人潮涌向食堂，一份热饭、几声说笑，是午间最踏实的慰藉。</p>
+          </div>
+        </li>
+        <li class="day-item" style="--node:#2c8f83">
+          <span class="day-node" aria-hidden="true"></span>
+          <div class="day-body">
+            <p class="day-when"><span class="day-time">午后 14:00</span><span class="day-sep">·</span><strong>实验实训</strong></p>
+            <p class="day-desc">走进实验实训中心，仪器启动、代码跑通，课本上的知识在双手中真正落地。</p>
+          </div>
+        </li>
+        <li class="day-item" style="--node:#c05e42">
+          <span class="day-node" aria-hidden="true"></span>
+          <div class="day-body">
+            <p class="day-when"><span class="day-time">黄昏 18:00</span><span class="day-sep">·</span><strong>体育运动</strong></p>
+            <p class="day-desc">夕阳把球场染成暖色，篮球、跑步、羽毛球轮番上场，少年们在汗水中尽情舒展。</p>
+          </div>
+        </li>
+        <li class="day-item" style="--node:#6a63b8">
+          <span class="day-node" aria-hidden="true"></span>
+          <div class="day-body">
+            <p class="day-when"><span class="day-time">傍晚 19:30</span><span class="day-sep">·</span><strong>图书馆阅读</strong></p>
+            <p class="day-desc">晚霞散尽，图书馆的灯次第亮起，挑一本喜欢的书，把喧闹的一天调成静音。</p>
+          </div>
+        </li>
+        <li class="day-item" style="--node:#5364b4">
+          <span class="day-node" aria-hidden="true"></span>
+          <div class="day-body">
+            <p class="day-when"><span class="day-time">20:00</span><span class="day-sep">·</span><strong>校园跑</strong></p>
+            <p class="day-desc">夜色渐深，跑道上的脚步一圈圈向前，呼吸与心跳交织成青春最有力的节拍。</p>
+          </div>
+        </li>
+        <li class="day-item" style="--node:#3f4a9c">
+          <span class="day-node" aria-hidden="true"></span>
+          <div class="day-body">
+            <p class="day-when"><span class="day-time">夜晚 21:00</span><span class="day-sep">·</span><strong>云湖伴走</strong></p>
+            <p class="day-desc">云湖水面映着点点灯火，晚风拂过，与同伴慢慢走过湖畔，为这一天画下温柔的句号。</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+
+    <!-- 青春励志语录 · 逐字动态展示（位于「长工人的一天」与页脚校训之间） -->
+    <div class="motto-band" id="mottoBand" aria-label="青春励志语录">
+      <div class="motto-stage" id="mottoStage">
+        <span class="motto-mark" aria-hidden="true">“</span>
+        <span class="motto-kicker">WORDS FOR YOU · 青春励志语录</span>
+        <h3 class="motto-title">写给正在努力的你</h3>
+        <div class="motto-body">
+          <p class="motto-text" aria-hidden="true"><span class="motto-typed" id="mottoTyped">道虽迩，不行不至；事虽小，不为不成。</span><i class="motto-caret" id="mottoCaret" aria-hidden="true"></i></p>
+          <p class="motto-from is-on" id="mottoFrom" aria-hidden="true">—— 《荀子·修身》</p>
+        </div>
+        <p class="motto-sr" id="mottoSr" aria-live="polite">道虽迩，不行不至；事虽小，不为不成。——《荀子·修身》</p>
+        <div class="motto-foot">
+          <button class="motto-nav" id="mottoPrev" type="button" aria-label="上一条励志语录" title="上一条语录">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+          </button>
+          <div class="motto-dots" id="mottoDots" role="group" aria-label="选择励志语录"></div>
+          <span class="motto-count" id="mottoCount" aria-hidden="true">01 / 10</span>
+          <button class="motto-nav" id="mottoNext" type="button" aria-label="下一条励志语录" title="下一条语录">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 页脚 -->
+  <footer class="site-footer" id="siteFooter" aria-label="页脚">
+    <svg class="footer-wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+      <path d="M0,0 H1440 V24 C1260,56 1120,16 940,26 C760,36 640,58 460,36 C300,16 140,22 0,30 Z" fill="#dcecfb"></path>
+    </svg>
+    <div class="footer-inner">
+      <p class="footer-motto" aria-label="校训：笃志、诚朴、精工、致远">
+        <span>笃志</span><i aria-hidden="true">·</i><span>诚朴</span><i aria-hidden="true">·</i><span>精工</span><i aria-hidden="true">·</i><span>致远</span>
+      </p>
+      <p class="footer-quote">愿每一个从这里出发的人，都能不忘初心，最终都能实现当初的梦，去做顶天立地的事，成为心目中的那个自己！</p>
+      <p class="footer-now">
+        <span class="footer-now-label">现在是</span>
+        <time class="footer-clock" id="footerClock" datetime="--:--">--:--</time>
+        <span class="footer-now-sep" aria-hidden="true">·</span>
+        <span class="footer-now-text" id="footerNowText">正在读取校园此刻的时光…</span>
+      </p>
+      <div class="footer-declare">
+        <button class="footer-declare-toggle" id="footerDeclareBtn" type="button" aria-expanded="false" aria-controls="footerDeclarePanel">
+          <span class="fd-arrow" aria-hidden="true">▶</span>
+          <span>素材使用与合规声明</span>
+        </button>
+        <div class="footer-declare-panel" id="footerDeclarePanel" hidden>
+          <p>本页面所使用的图片、视频均来自长沙工业学院官网及官方公众号，未进行任何商用，仅作为 AIPC 参赛作品展示使用。</p>
+          <p>页面文字与数据整理自学校官网及官方公众号公开信息，数据截至 2026 年 12 月 29 日，如有更新，请以官方发布为准。</p>
+          <p>本页面由 WorkBuddy AI 辅助创作。</p>
+          <p>访问统计声明：本站访问统计由站点自有接口（Netlify Functions + Netlify Blobs）实时累计，网站部署至 Netlify 后从 0 开始计数。累计访问量按打开次数统计，每次打开页面计 1 次（同一设备重复访问也会累加）；访问用户量按匿名访客标识去重，同一浏览器首次访问计为 1 位用户，之后重复打开不再增加（更换设备/浏览器、无痕模式或清除浏览器数据后会视为新用户）。统计只使用随机生成的匿名标识 Cookie，不收集姓名、手机号等个人信息。</p>
+          <p>背景音乐：成龙《谢谢一辈子》（作词：李安修，作曲：周杰伦），版权归原权利人所有，仅作校园文化展示、非商用；点击右下角音乐按钮可随时开启或关闭。</p>
+        </div>
+      </div>
+      <!-- 校园应用 · 长工大学伴 -->
+      <div class="footer-app">
+        <img decoding="async" class="footer-app-icon" src="assets/images/app-icon.jpg" width="480" height="518" alt="长工大学伴 App 图标：长工书法字与 CIT buddy" loading="lazy">
+        <h4 class="footer-app-name">长工大学伴<small>CIT Buddy · 校园 APP</small></h4>
+        <p class="footer-app-intro"><b>产品介绍：</b>这是一个长工学子推出的产品，希望实现的目标是查看课表，并能做到课程提醒；加入自习室，能找到属于你的学习搭子，你的挚友，你的道友；发布校园墙，在这里长工人都可以互相交流；还有一个专属个人工具，在这里你可以打卡，理财，番茄钟，口语练习，待办集，倒计时，励志语录等</p>
+      </div>
+      <div class="footer-divider" aria-hidden="true"></div>
+      <div class="footer-meta">
+        <p>图文资料来源：长沙工业学院官网（www.ccsut.edu.cn）及官方公众号，数据截至 2026 年 12 月 29 日</p>
+        <p>学校地址：湖南省长沙市望城区旺旺西路 366 号 · 招生信息以官网及官方招生平台发布为准</p>
+        <p>本页面为 AIPC 竞赛参赛作品，仅用于竞赛展示，不作商用 · WorkBuddy AI 辅助创作</p>
+      </div>
+      <!-- 页脚 · 实时访问统计（站点自有接口 /api/visit：每次打开累计访问量 +1；仅新用户首次访问时访问用户量 +1；部署到 Netlify 后从 0 开始累计） -->
+      <div class="footer-visits is-loading" id="footerVisits" aria-label="网站实时访问量统计">
+        <div class="visit-head">
+          <span class="visit-live" id="visitStatus">
+            <i class="visit-dot" aria-hidden="true"></i>
+            <span id="visitStatusText">正在获取访问数据…</span>
+          </span>
+          <button class="visit-refresh" id="visitRefresh" type="button" aria-label="刷新访问统计" title="刷新访问统计">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14.6-4.4M4 4v4h4M4 13a8 8 0 0 0 14.6 4.4M20 20v-4h-4"/></svg>
+          </button>
+        </div>
+        <div class="visit-stats">
+          <div class="visit-stat">
+            <span class="visit-label" id="visitLabelTotal">累计访问量</span>
+            <strong class="visit-num" id="visitTotal">--</strong>
+            <span class="visit-unit" id="visitUnitTotal">次</span>
+          </div>
+          <span class="visit-sep" aria-hidden="true"></span>
+          <div class="visit-stat">
+            <span class="visit-label" id="visitLabelUsers">访问用户量</span>
+            <strong class="visit-num" id="visitUsers">--</strong>
+            <span class="visit-unit" id="visitUnitUsers">人</span>
+          </div>
+        </div>
+        <p class="visit-note" id="visitNote">正在连接访问统计服务…</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 校园评语按钮（位于音乐按钮正上方）：打开评语弹层，查看与发表对学校的评语 -->
+  <button class="comment-btn" id="commentBtn" type="button" aria-haspopup="dialog" aria-controls="commentOverlay" aria-expanded="false" aria-label="写下对长沙工业学院的评语" title="写评语 · 看评语">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H8l-4 4V5a2 2 0 0 1 2-2h13a2 2 0 0 1 2 2z"/><path d="M8 9h8M8 13h5"/></svg>
+  </button>
+
+  <!-- 背景音乐开关（位于“回到顶部”按钮正上方）：点击播放/关闭 成龙《谢谢一辈子》 -->
+  <button class="music-btn" id="musicBtn" type="button" aria-pressed="false" aria-label="播放背景音乐：成龙《谢谢一辈子》" title="点击播放背景音乐：成龙《谢谢一辈子》">
+    <svg class="music-note" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 17.5V6.2l10-2v11.3"/><circle cx="6.4" cy="17.5" r="2.6"/><circle cx="16.4" cy="15.5" r="2.6"/></svg>
+    <span class="music-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+  </button>
+  <audio id="bgmAudio" src="assets/audio/xiexie-yibeizi.mp3" preload="none" loop></audio>
+
+  <button class="to-top" id="toTop" type="button" aria-label="回到顶部" title="回到顶部">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+
+  <!-- 宣传片放大观看 -->
+  <div class="video-lightbox" id="videoLightbox" role="dialog" aria-modal="true" aria-label="长沙工业学院宣传片放大观看">
+    <button class="vl-close" id="vlClose" aria-label="关闭宣传片放大观看">
+      <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <div class="vl-stage">
+      <video class="vl-video" id="vlVideo" controls playsinline webkit-playsinline x5-playsinline x5-video-player-type="h5" preload="metadata" poster="assets/images/promo-poster.jpg" aria-label="长沙工业学院宣传片（放大）">
+        您的浏览器不支持视频播放。
+      </video>
+      <div class="vl-fallback" id="vlFallback" hidden>
+        <p>当前浏览器未能播放本地视频</p>
+        <a class="fv-fallback-btn is-primary" id="vlOpen" href="assets/video/school-promo.mp4" target="_blank" rel="noopener">用系统播放器打开</a>
+      </div>
+    </div>
+    <div class="vl-hint">点击空白处或按 Esc 关闭</div>
+  </div>
+
+  <!-- 图片放大查看 -->
+  <div class="img-lightbox" id="imgLightbox" role="dialog" aria-modal="true" aria-label="图片放大查看">
+    <button class="ilb-close" id="ilbClose" aria-label="关闭放大查看">
+      <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <img decoding="async" class="ilb-img" id="ilbImg" alt="长沙工业学院校门（放大）">
+    <div class="ilb-hint">点击空白处或按 Esc 关闭</div>
+  </div>
+
+  <!-- 软件工程学院介绍详情 -->
+  <div class="article-modal" id="articleModal" role="dialog" aria-modal="true" aria-label="软件工程学院介绍">
+    <div class="article-bar">
+      <div class="article-bar-title">
+        <strong>软件工程学院</strong>
+        <span>一图读懂长沙工业学院</span>
+      </div>
+      <div class="article-bar-actions">
+        <a class="article-source" href="https://mp.weixin.qq.com/s/D6tnPmxyYaale192w9w1ow" target="_blank" rel="noopener">查看原文</a>
+        <button class="article-close" id="articleClose" aria-label="关闭">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="article-scroll" id="articleScroll">
+      <div class="article-pages">
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/soft-college/soft-01-m.jpg" type="image/jpeg">
+        <img src="assets/images/soft-college/soft-01.jpg" decoding="async" class="article-img" alt="软件工程学院介绍图 1" loading="lazy" width="1080" height="1900">
+      </picture>
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/soft-college/soft-02-m.jpg" type="image/jpeg">
+        <img src="assets/images/soft-college/soft-02.jpg" decoding="async" class="article-img" alt="软件工程学院介绍图 2" loading="lazy" width="1080" height="1128">
+      </picture>
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/soft-college/soft-03-m.jpg" type="image/jpeg">
+        <img src="assets/images/soft-college/soft-03.jpg" decoding="async" class="article-img" alt="软件工程学院介绍图 3" loading="lazy" width="1080" height="2471">
+      </picture>
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/soft-college/soft-04-m.jpg" type="image/jpeg">
+        <img src="assets/images/soft-college/soft-04.jpg" decoding="async" class="article-img" alt="软件工程学院介绍图 4" loading="lazy" width="1080" height="2276">
+      </picture>
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/soft-college/soft-05-m.jpg" type="image/jpeg">
+        <img src="assets/images/soft-college/soft-05.jpg" decoding="async" class="article-img" alt="软件工程学院介绍图 5" loading="lazy" width="1080" height="2035">
+      </picture>
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/soft-college/soft-06-m.jpg" type="image/jpeg">
+        <img src="assets/images/soft-college/soft-06.jpg" decoding="async" class="article-img" alt="软件工程学院介绍图 6" loading="lazy" width="1080" height="2298">
+      </picture>
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/soft-college/soft-07-m.jpg" type="image/jpeg">
+        <img src="assets/images/soft-college/soft-07.jpg" decoding="async" class="article-img" alt="软件工程学院介绍图 7" loading="lazy" width="1080" height="2217">
+      </picture>
+      <img decoding="async" class="article-img" src="assets/images/soft-college/soft-08.jpg" alt="软件工程学院介绍图 8" loading="lazy" width="1080" height="1125">
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/soft-college/soft-09-m.jpg" type="image/jpeg">
+        <img src="assets/images/soft-college/soft-09.jpg" decoding="async" class="article-img" alt="软件工程学院介绍图 9" loading="lazy" width="1080" height="1661">
+      </picture>
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/soft-college/soft-10-m.jpg" type="image/jpeg">
+        <img src="assets/images/soft-college/soft-10.jpg" decoding="async" class="article-img" alt="软件工程学院介绍图 10" loading="lazy" width="1080" height="4797">
+      </picture>
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/soft-college/soft-11-m.jpg" type="image/jpeg">
+        <img src="assets/images/soft-college/soft-11.jpg" decoding="async" class="article-img" alt="软件工程学院介绍图 11" loading="lazy" width="1080" height="2388">
+      </picture>
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/soft-college/soft-12-m.jpg" type="image/jpeg">
+        <img src="assets/images/soft-college/soft-12.jpg" decoding="async" class="article-img" alt="软件工程学院介绍图 12" loading="lazy" width="1080" height="1643">
+      </picture>
+      <img decoding="async" class="article-img" src="assets/images/soft-college/soft-13.jpg" alt="软件工程学院介绍图 13" loading="lazy" width="1080" height="737">
+      <img decoding="async" class="article-img" src="assets/images/soft-college/soft-14.jpg" alt="软件工程学院介绍图 14" loading="lazy" width="1080" height="1030">
+      </div>
+      <div class="article-end">— 内容来源：长沙工业学院官方公众号 —</div>
+    </div>
+  </div>
+
+
+  <!-- 机电工程学院介绍详情 -->
+  <div class="article-modal" id="mechModal" role="dialog" aria-modal="true" aria-label="机电工程学院介绍">
+    <div class="article-bar">
+      <div class="article-bar-title">
+        <strong>机电工程学院</strong>
+        <span>一图读懂长沙工业学院</span>
+      </div>
+      <div class="article-bar-actions">
+        <a class="article-source" href="https://mp.weixin.qq.com/s/wZHQytVh0SU7GEPvJLg6_g" target="_blank" rel="noopener">查看原文</a>
+        <button class="article-close" id="mechClose" aria-label="关闭">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="article-scroll" id="mechScroll">
+      <div class="article-pages">
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/mech-college/mech-01-m.jpg" type="image/jpeg">
+        <img src="assets/images/mech-college/mech-01.jpg" decoding="async" class="article-img" alt="机电工程学院介绍图 1" loading="lazy" width="1080" height="1900">
+      </picture>
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/mech-college/mech-02-m.jpg" type="image/jpeg">
+        <img src="assets/images/mech-college/mech-02.jpg" decoding="async" class="article-img" alt="机电工程学院介绍图 2" loading="lazy" width="1080" height="1020">
+      </picture>
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/mech-college/mech-03-m.jpg" type="image/jpeg">
+        <img src="assets/images/mech-college/mech-03.jpg" decoding="async" class="article-img" alt="机电工程学院介绍图 3" loading="lazy" width="1080" height="1627">
+      </picture>
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/mech-college/mech-04-m.jpg" type="image/jpeg">
+        <img src="assets/images/mech-college/mech-04.jpg" decoding="async" class="article-img" alt="机电工程学院介绍图 4" loading="lazy" width="1080" height="1359">
+      </picture>
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/mech-college/mech-05-m.jpg" type="image/jpeg">
+        <img src="assets/images/mech-college/mech-05.jpg" decoding="async" class="article-img" alt="机电工程学院介绍图 5" loading="lazy" width="1080" height="1236">
+      </picture>
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/mech-college/mech-06-m.jpg" type="image/jpeg">
+        <img src="assets/images/mech-college/mech-06.jpg" decoding="async" class="article-img" alt="机电工程学院介绍图 6" loading="lazy" width="1080" height="1666">
+      </picture>
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/mech-college/mech-07-m.jpg" type="image/jpeg">
+        <img src="assets/images/mech-college/mech-07.jpg" decoding="async" class="article-img" alt="机电工程学院介绍图 7" loading="lazy" width="1080" height="2980">
+      </picture>
+      <img decoding="async" class="article-img" src="assets/images/mech-college/mech-08.jpg" alt="机电工程学院介绍图 8" loading="lazy" width="1080" height="870">
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/mech-college/mech-09-m.jpg" type="image/jpeg">
+        <img src="assets/images/mech-college/mech-09.jpg" decoding="async" class="article-img" alt="机电工程学院介绍图 9" loading="lazy" width="1080" height="1132">
+      </picture>
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/mech-college/mech-10-m.jpg" type="image/jpeg">
+        <img src="assets/images/mech-college/mech-10.jpg" decoding="async" class="article-img" alt="机电工程学院介绍图 10" loading="lazy" width="1080" height="1230">
+      </picture>
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/mech-college/mech-11-m.jpg" type="image/jpeg">
+        <img src="assets/images/mech-college/mech-11.jpg" decoding="async" class="article-img" alt="机电工程学院介绍图 11" loading="lazy" width="1080" height="3236">
+      </picture>
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/mech-college/mech-12-m.jpg" type="image/jpeg">
+        <img src="assets/images/mech-college/mech-12.jpg" decoding="async" class="article-img" alt="机电工程学院介绍图 12" loading="lazy" width="1080" height="2458">
+      </picture>
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/mech-college/mech-13-m.jpg" type="image/jpeg">
+        <img src="assets/images/mech-college/mech-13.jpg" decoding="async" class="article-img" alt="机电工程学院介绍图 13" loading="lazy" width="1080" height="3238">
+      </picture>
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/mech-college/mech-14-m.jpg" type="image/jpeg">
+        <img src="assets/images/mech-college/mech-14.jpg" decoding="async" class="article-img" alt="机电工程学院介绍图 14" loading="lazy" width="1080" height="3000">
+      </picture>
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/mech-college/mech-15-m.jpg" type="image/jpeg">
+        <img src="assets/images/mech-college/mech-15.jpg" decoding="async" class="article-img" alt="机电工程学院介绍图 15" loading="lazy" width="1080" height="2038">
+      </picture>
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/mech-college/mech-16-m.jpg" type="image/jpeg">
+        <img src="assets/images/mech-college/mech-16.jpg" decoding="async" class="article-img" alt="机电工程学院介绍图 16" loading="lazy" width="1080" height="1948">
+      </picture>
+      <img decoding="async" class="article-img" src="assets/images/mech-college/mech-17.jpg" alt="机电工程学院介绍图 17" loading="lazy" width="1080" height="1030">
+      </div>
+      <div class="article-end">— 内容来源：长沙工业学院官方公众号 —</div>
+    </div>
+  </div>
+
+
+  <!-- 电子信息工程学院介绍详情 -->
+  <div class="article-modal" id="elecModal" role="dialog" aria-modal="true" aria-label="电子信息工程学院介绍">
+    <div class="article-bar">
+      <div class="article-bar-title">
+        <strong>电子信息工程学院</strong>
+        <span>一图读懂长沙工业学院</span>
+      </div>
+      <div class="article-bar-actions">
+        <a class="article-source" href="https://mp.weixin.qq.com/s/TRDEFi5SG37pJxTLTpDZIQ" target="_blank" rel="noopener">查看原文</a>
+        <button class="article-close" id="elecClose" aria-label="关闭">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="article-scroll" id="elecScroll">
+      <div class="article-pages">
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/elec-college/elec-01-m.jpg" type="image/jpeg">
+        <img src="assets/images/elec-college/elec-01.jpg" decoding="async" class="article-img" alt="电子信息工程学院介绍图 1" loading="lazy" width="1080" height="1900">
+      </picture>
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/elec-college/elec-02-m.jpg" type="image/jpeg">
+        <img src="assets/images/elec-college/elec-02.jpg" decoding="async" class="article-img" alt="电子信息工程学院介绍图 2" loading="lazy" width="1080" height="1490">
+      </picture>
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/elec-college/elec-03-m.jpg" type="image/jpeg">
+        <img src="assets/images/elec-college/elec-03.jpg" decoding="async" class="article-img" alt="电子信息工程学院介绍图 3" loading="lazy" width="1080" height="2420">
+      </picture>
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/elec-college/elec-04-m.jpg" type="image/jpeg">
+        <img src="assets/images/elec-college/elec-04.jpg" decoding="async" class="article-img" alt="电子信息工程学院介绍图 4" loading="lazy" width="1080" height="2187">
+      </picture>
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/elec-college/elec-05-m.jpg" type="image/jpeg">
+        <img src="assets/images/elec-college/elec-05.jpg" decoding="async" class="article-img" alt="电子信息工程学院介绍图 5" loading="lazy" width="1080" height="2187">
+      </picture>
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/elec-college/elec-06-m.jpg" type="image/jpeg">
+        <img src="assets/images/elec-college/elec-06.jpg" decoding="async" class="article-img" alt="电子信息工程学院介绍图 6" loading="lazy" width="1080" height="4342">
+      </picture>
+      <img decoding="async" class="article-img" src="assets/images/elec-college/elec-07.jpg" alt="电子信息工程学院介绍图 7" loading="lazy" width="1080" height="930">
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/elec-college/elec-08-m.jpg" type="image/jpeg">
+        <img src="assets/images/elec-college/elec-08.jpg" decoding="async" class="article-img" alt="电子信息工程学院介绍图 8" loading="lazy" width="1080" height="4872">
+      </picture>
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/elec-college/elec-09-m.jpg" type="image/jpeg">
+        <img src="assets/images/elec-college/elec-09.jpg" decoding="async" class="article-img" alt="电子信息工程学院介绍图 9" loading="lazy" width="1080" height="2915">
+      </picture>
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/elec-college/elec-10-m.jpg" type="image/jpeg">
+        <img src="assets/images/elec-college/elec-10.jpg" decoding="async" class="article-img" alt="电子信息工程学院介绍图 10" loading="lazy" width="1080" height="4253">
+      </picture>
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/elec-college/elec-11-m.jpg" type="image/jpeg">
+        <img src="assets/images/elec-college/elec-11.jpg" decoding="async" class="article-img" alt="电子信息工程学院介绍图 11" loading="lazy" width="1080" height="2521">
+      </picture>
+      <img decoding="async" class="article-img" src="assets/images/elec-college/elec-12.jpg" alt="电子信息工程学院介绍图 12" loading="lazy" width="1080" height="1030">
+      </div>
+      <div class="article-end">— 内容来源：长沙工业学院官方公众号 —</div>
+    </div>
+  </div>
+
+
+  <!-- 经济与管理学院介绍详情 -->
+  <div class="article-modal" id="emModal" role="dialog" aria-modal="true" aria-label="经济与管理学院介绍">
+    <div class="article-bar">
+      <div class="article-bar-title">
+        <strong>经济与管理学院</strong>
+        <span>一图读懂长沙工业学院</span>
+      </div>
+      <div class="article-bar-actions">
+        <a class="article-source" href="https://mp.weixin.qq.com/s/_VVxB8v20asgOzB2A5a5Fg" target="_blank" rel="noopener">查看原文</a>
+        <button class="article-close" id="emClose" aria-label="关闭">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="article-scroll" id="emScroll">
+      <div class="article-pages">
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/em-college/em-01-m.jpg" type="image/jpeg">
+        <img src="assets/images/em-college/em-01.jpg" decoding="async" class="article-img" alt="经济与管理学院介绍图 1" loading="lazy" width="1080" height="1900">
+      </picture>
+      <img decoding="async" class="article-img" src="assets/images/em-college/em-02.jpg" alt="经济与管理学院介绍图 2" loading="lazy" width="1080" height="496">
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/em-college/em-03-m.jpg" type="image/jpeg">
+        <img src="assets/images/em-college/em-03.jpg" decoding="async" class="article-img" alt="经济与管理学院介绍图 3" loading="lazy" width="1080" height="2772">
+      </picture>
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/em-college/em-04-m.jpg" type="image/jpeg">
+        <img src="assets/images/em-college/em-04.jpg" decoding="async" class="article-img" alt="经济与管理学院介绍图 4" loading="lazy" width="1080" height="2069">
+      </picture>
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/em-college/em-05-m.jpg" type="image/jpeg">
+        <img src="assets/images/em-college/em-05.jpg" decoding="async" class="article-img" alt="经济与管理学院介绍图 5" loading="lazy" width="1080" height="2787">
+      </picture>
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/em-college/em-06-m.jpg" type="image/jpeg">
+        <img src="assets/images/em-college/em-06.jpg" decoding="async" class="article-img" alt="经济与管理学院介绍图 6" loading="lazy" width="1080" height="1979">
+      </picture>
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/em-college/em-07-m.jpg" type="image/jpeg">
+        <img src="assets/images/em-college/em-07.jpg" decoding="async" class="article-img" alt="经济与管理学院介绍图 7" loading="lazy" width="1080" height="1350">
+      </picture>
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/em-college/em-08-m.jpg" type="image/jpeg">
+        <img src="assets/images/em-college/em-08.jpg" decoding="async" class="article-img" alt="经济与管理学院介绍图 8" loading="lazy" width="1080" height="1241">
+      </picture>
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/em-college/em-09-m.jpg" type="image/jpeg">
+        <img src="assets/images/em-college/em-09.jpg" decoding="async" class="article-img" alt="经济与管理学院介绍图 9" loading="lazy" width="1080" height="1989">
+      </picture>
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/em-college/em-10-m.jpg" type="image/jpeg">
+        <img src="assets/images/em-college/em-10.jpg" decoding="async" class="article-img" alt="经济与管理学院介绍图 10" loading="lazy" width="1080" height="2843">
+      </picture>
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/em-college/em-11-m.jpg" type="image/jpeg">
+        <img src="assets/images/em-college/em-11.jpg" decoding="async" class="article-img" alt="经济与管理学院介绍图 11" loading="lazy" width="1080" height="2458">
+      </picture>
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/em-college/em-12-m.jpg" type="image/jpeg">
+        <img src="assets/images/em-college/em-12.jpg" decoding="async" class="article-img" alt="经济与管理学院介绍图 12" loading="lazy" width="1080" height="1826">
+      </picture>
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/em-college/em-13-m.jpg" type="image/jpeg">
+        <img src="assets/images/em-college/em-13.jpg" decoding="async" class="article-img" alt="经济与管理学院介绍图 13" loading="lazy" width="1080" height="2700">
+      </picture>
+      <img decoding="async" class="article-img" src="assets/images/em-college/em-14.jpg" alt="经济与管理学院介绍图 14" loading="lazy" width="1080" height="1030">
+      </div>
+      <div class="article-end">— 内容来源：长沙工业学院官方公众号 —</div>
+    </div>
+  </div>
+
+
+  <!-- 网络空间安全学院介绍详情 -->
+  <div class="article-modal" id="csModal" role="dialog" aria-modal="true" aria-label="网络空间安全学院介绍">
+    <div class="article-bar">
+      <div class="article-bar-title">
+        <strong>网络空间安全学院</strong>
+        <span>一图读懂长沙工业学院</span>
+      </div>
+      <div class="article-bar-actions">
+        <a class="article-source" href="https://mp.weixin.qq.com/s/rSfEEqsnn_EqF-XI440_Zg" target="_blank" rel="noopener">查看原文</a>
+        <button class="article-close" id="csClose" aria-label="关闭">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="article-scroll" id="csScroll">
+      <div class="article-pages">
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/cs-college/cs-01-m.jpg" type="image/jpeg">
+        <img src="assets/images/cs-college/cs-01.jpg" decoding="async" class="article-img" alt="网络空间安全学院介绍图 1" loading="lazy" width="1080" height="1900">
+      </picture>
+      <img decoding="async" class="article-img" src="assets/images/cs-college/cs-02.jpg" alt="网络空间安全学院介绍图 2" loading="lazy" width="1080" height="426">
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/cs-college/cs-03-m.jpg" type="image/jpeg">
+        <img src="assets/images/cs-college/cs-03.jpg" decoding="async" class="article-img" alt="网络空间安全学院介绍图 3" loading="lazy" width="1080" height="3251">
+      </picture>
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/cs-college/cs-04-m.jpg" type="image/jpeg">
+        <img src="assets/images/cs-college/cs-04.jpg" decoding="async" class="article-img" alt="网络空间安全学院介绍图 4" loading="lazy" width="1080" height="2178">
+      </picture>
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/cs-college/cs-05-m.jpg" type="image/jpeg">
+        <img src="assets/images/cs-college/cs-05.jpg" decoding="async" class="article-img" alt="网络空间安全学院介绍图 5" loading="lazy" width="1080" height="4898">
+      </picture>
+      <img decoding="async" class="article-img" src="assets/images/cs-college/cs-06.jpg" alt="网络空间安全学院介绍图 6" loading="lazy" width="1080" height="656">
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/cs-college/cs-07-m.jpg" type="image/jpeg">
+        <img src="assets/images/cs-college/cs-07.jpg" decoding="async" class="article-img" alt="网络空间安全学院介绍图 7" loading="lazy" width="1080" height="1975">
+      </picture>
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/cs-college/cs-08-m.jpg" type="image/jpeg">
+        <img src="assets/images/cs-college/cs-08.jpg" decoding="async" class="article-img" alt="网络空间安全学院介绍图 8" loading="lazy" width="1080" height="1853">
+      </picture>
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/cs-college/cs-09-m.jpg" type="image/jpeg">
+        <img src="assets/images/cs-college/cs-09.jpg" decoding="async" class="article-img" alt="网络空间安全学院介绍图 9" loading="lazy" width="1080" height="1359">
+      </picture>
+      <img decoding="async" class="article-img" src="assets/images/cs-college/cs-10.jpg" alt="网络空间安全学院介绍图 10" loading="lazy" width="1080" height="1030">
+      </div>
+      <div class="article-end">— 内容来源：长沙工业学院官方公众号 —</div>
+    </div>
+  </div>
+
+
+  <!-- 艺术与设计学院介绍详情 -->
+  <div class="article-modal" id="artModal" role="dialog" aria-modal="true" aria-label="艺术与设计学院介绍">
+    <div class="article-bar">
+      <div class="article-bar-title">
+        <strong>艺术与设计学院</strong>
+        <span>一图读懂长沙工业学院</span>
+      </div>
+      <div class="article-bar-actions">
+        <a class="article-source" href="https://mp.weixin.qq.com/s/oe4k_BACBxhxZiVdDn2CiA" target="_blank" rel="noopener">查看原文</a>
+        <button class="article-close" id="artClose" aria-label="关闭">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="article-scroll" id="artScroll">
+      <div class="article-pages">
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/art-college/art-01-m.jpg" type="image/jpeg">
+        <img src="assets/images/art-college/art-01.jpg" decoding="async" class="article-img" alt="艺术与设计学院介绍图 1" loading="lazy" width="1080" height="1900">
+      </picture>
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/art-college/art-02-m.jpg" type="image/jpeg">
+        <img src="assets/images/art-college/art-02.jpg" decoding="async" class="article-img" alt="艺术与设计学院介绍图 2" loading="lazy" width="1080" height="1461">
+      </picture>
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/art-college/art-03-m.jpg" type="image/jpeg">
+        <img src="assets/images/art-college/art-03.jpg" decoding="async" class="article-img" alt="艺术与设计学院介绍图 3" loading="lazy" width="1080" height="1736">
+      </picture>
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/art-college/art-04-m.jpg" type="image/jpeg">
+        <img src="assets/images/art-college/art-04.jpg" decoding="async" class="article-img" alt="艺术与设计学院介绍图 4" loading="lazy" width="1080" height="1549">
+      </picture>
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/art-college/art-05-m.jpg" type="image/jpeg">
+        <img src="assets/images/art-college/art-05.jpg" decoding="async" class="article-img" alt="艺术与设计学院介绍图 5" loading="lazy" width="1080" height="2416">
+      </picture>
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/art-college/art-06-m.jpg" type="image/jpeg">
+        <img src="assets/images/art-college/art-06.jpg" decoding="async" class="article-img" alt="艺术与设计学院介绍图 6" loading="lazy" width="1080" height="1881">
+      </picture>
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/art-college/art-07-m.jpg" type="image/jpeg">
+        <img src="assets/images/art-college/art-07.jpg" decoding="async" class="article-img" alt="艺术与设计学院介绍图 7" loading="lazy" width="1080" height="2549">
+      </picture>
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/art-college/art-08-m.jpg" type="image/jpeg">
+        <img src="assets/images/art-college/art-08.jpg" decoding="async" class="article-img" alt="艺术与设计学院介绍图 8" loading="lazy" width="1080" height="1055">
+      </picture>
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/art-college/art-09-m.jpg" type="image/jpeg">
+        <img src="assets/images/art-college/art-09.jpg" decoding="async" class="article-img" alt="艺术与设计学院介绍图 9" loading="lazy" width="1080" height="2095">
+      </picture>
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/art-college/art-10-m.jpg" type="image/jpeg">
+        <img src="assets/images/art-college/art-10.jpg" decoding="async" class="article-img" alt="艺术与设计学院介绍图 10" loading="lazy" width="1080" height="3840">
+      </picture>
+      <picture>
+        <source media="(max-width: 820px)" srcset="assets/images/art-college/art-11-m.jpg" type="image/jpeg">
+        <img src="assets/images/art-college/art-11.jpg" decoding="async" class="article-img" alt="艺术与设计学院介绍图 11" loading="lazy" width="1080" height="3337">
+      </picture>
+      <img decoding="async" class="article-img" src="assets/images/art-college/art-12.jpg" alt="艺术与设计学院介绍图 12" loading="lazy" width="1080" height="1030">
+      </div>
+      <div class="article-end">— 内容来源：长沙工业学院官方公众号 —</div>
+    </div>
+  </div>
+
+  <!-- 跃动的青春 · 图集查看 -->
+  <div class="gallery-modal" id="youthGallery" role="dialog" aria-modal="true" aria-label="跃动的青春图集">
+    <div class="gallery-bar">
+      <div class="gallery-bar-title">
+        <strong>跃动的青春</strong>
+        <span>长沙工业学院 · 校园生活剪影</span>
+      </div>
+      <div class="gallery-bar-actions">
+        <button class="gallery-play" id="galleryPlay" aria-label="暂停自动播放" title="暂停/播放">
+          <svg class="ico-pause" viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>
+          <svg class="ico-play" viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+        </button>
+        <button class="gallery-close" id="galleryClose" aria-label="关闭">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="gallery-body">
+      <button class="gallery-arrow gallery-prev" id="galleryPrev" aria-label="上一张">
+        <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>
+      </button>
+      <div class="gallery-stage" id="galleryStage">
+        <div class="gallery-slide is-active"><picture>
+  <source media="(max-width: 820px)" srcset="assets/images/youth/youth-01-m.jpg" type="image/jpeg">
+  <img src="assets/images/youth/youth-01.jpg" decoding="async" alt="军训队列训练" loading="lazy" width="1080" height="720">
+</picture><div class="gallery-cap"><strong>军训队列训练</strong><span>军训场上，从站姿到手势，汗水见证成长</span></div></div>
+        <div class="gallery-slide"><picture>
+  <source media="(max-width: 820px)" srcset="assets/images/youth/youth-02-m.jpg" type="image/jpeg">
+  <img src="assets/images/youth/youth-02.jpg" decoding="async" alt="军训方阵" loading="lazy" width="1080" height="720">
+</picture><div class="gallery-cap"><strong>军训方阵</strong><span>整齐划一的迷彩方阵，淬炼青春意志</span></div></div>
+        <div class="gallery-slide"><picture>
+  <source media="(max-width: 820px)" srcset="assets/images/youth/youth-03-m.jpg" type="image/jpeg">
+  <img src="assets/images/youth/youth-03.jpg" decoding="async" alt="跑步训练" loading="lazy" width="1080" height="720">
+</picture><div class="gallery-cap"><strong>跑步训练</strong><span>绕场奔跑，脚步奏响青春节拍</span></div></div>
+        <div class="gallery-slide"><picture>
+  <source media="(max-width: 820px)" srcset="assets/images/youth/youth-04-m.jpg" type="image/jpeg">
+  <img src="assets/images/youth/youth-04.jpg" decoding="async" alt="运动会开幕式" loading="lazy" width="1280" height="853">
+</picture><div class="gallery-cap"><strong>运动会开幕式</strong><span>彩旗飘扬，运动会开幕式点燃全场</span></div></div>
+        <div class="gallery-slide"><picture>
+  <source media="(max-width: 820px)" srcset="assets/images/youth/youth-05-m.jpg" type="image/jpeg">
+  <img src="assets/images/youth/youth-05.jpg" decoding="async" alt="学院方阵入场" loading="lazy" width="1280" height="853">
+</picture><div class="gallery-cap"><strong>学院方阵入场</strong><span>昂首阔步，学院方阵展现风采</span></div></div>
+        <div class="gallery-slide"><picture>
+  <source media="(max-width: 820px)" srcset="assets/images/youth/youth-06-m.jpg" type="image/jpeg">
+  <img src="assets/images/youth/youth-06.jpg" decoding="async" alt="舞龙表演" loading="lazy" width="1280" height="853">
+</picture><div class="gallery-cap"><strong>舞龙表演</strong><span>金龙翻飞，非遗与青春相遇</span></div></div>
+        <div class="gallery-slide"><picture>
+  <source media="(max-width: 820px)" srcset="assets/images/youth/youth-07-m.jpg" type="image/jpeg">
+  <img src="assets/images/youth/youth-07.jpg" decoding="async" alt="啦啦操表演" loading="lazy" width="1280" height="853">
+</picture><div class="gallery-cap"><strong>啦啦操表演</strong><span>花球飞舞，笑容在阳光下闪耀</span></div></div>
+        <div class="gallery-slide"><picture>
+  <source media="(max-width: 820px)" srcset="assets/images/youth/youth-08-m.jpg" type="image/jpeg">
+  <img src="assets/images/youth/youth-08.jpg" decoding="async" alt="接力赛跑" loading="lazy" width="1280" height="853">
+</picture><div class="gallery-cap"><strong>接力赛跑</strong><span>接力棒的传递，是速度与信任的交接</span></div></div>
+        <div class="gallery-slide"><picture>
+  <source media="(max-width: 820px)" srcset="assets/images/youth/youth-09-m.jpg" type="image/jpeg">
+  <img src="assets/images/youth/youth-09.jpg" decoding="async" alt="迎新晚会" loading="lazy" width="1280" height="853">
+</picture><div class="gallery-cap"><strong>迎新晚会</strong><span>灯光璀璨，迎新晚会艺韵启新程</span></div></div>
+        <div class="gallery-slide"><picture>
+  <source media="(max-width: 820px)" srcset="assets/images/youth/youth-10-m.jpg" type="image/jpeg">
+  <img src="assets/images/youth/youth-10.jpg" decoding="async" alt="武术表演" loading="lazy" width="1280" height="853">
+</picture><div class="gallery-cap"><strong>武术表演</strong><span>招式行云流水，少年侠气尽显</span></div></div>
+      </div>
+      <button class="gallery-arrow gallery-next" id="galleryNext" aria-label="下一张">
+        <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg>
+      </button>
+    </div>
+    <div class="gallery-foot">
+      <div class="gallery-thumbs" id="galleryThumbs">
+        <button class="gallery-thumb is-active" data-index="0" aria-label="第1张：军训队列训练"><picture>
+  <source media="(max-width: 820px)" srcset="assets/images/youth/youth-01-m.jpg" type="image/jpeg">
+  <img src="assets/images/youth/youth-01.jpg" decoding="async" loading="lazy" alt="">
+</picture></button>
+        <button class="gallery-thumb" data-index="1" aria-label="第2张：军训方阵"><picture>
+  <source media="(max-width: 820px)" srcset="assets/images/youth/youth-02-m.jpg" type="image/jpeg">
+  <img src="assets/images/youth/youth-02.jpg" decoding="async" loading="lazy" alt="">
+</picture></button>
+        <button class="gallery-thumb" data-index="2" aria-label="第3张：跑步训练"><picture>
+  <source media="(max-width: 820px)" srcset="assets/images/youth/youth-03-m.jpg" type="image/jpeg">
+  <img src="assets/images/youth/youth-03.jpg" decoding="async" loading="lazy" alt="">
+</picture></button>
+        <button class="gallery-thumb" data-index="3" aria-label="第4张：运动会开幕式"><picture>
+  <source media="(max-width: 820px)" srcset="assets/images/youth/youth-04-m.jpg" type="image/jpeg">
+  <img src="assets/images/youth/youth-04.jpg" decoding="async" loading="lazy" alt="">
+</picture></button>
+        <button class="gallery-thumb" data-index="4" aria-label="第5张：学院方阵入场"><picture>
+  <source media="(max-width: 820px)" srcset="assets/images/youth/youth-05-m.jpg" type="image/jpeg">
+  <img src="assets/images/youth/youth-05.jpg" decoding="async" loading="lazy" alt="">
+</picture></button>
+        <button class="gallery-thumb" data-index="5" aria-label="第6张：舞龙表演"><picture>
+  <source media="(max-width: 820px)" srcset="assets/images/youth/youth-06-m.jpg" type="image/jpeg">
+  <img src="assets/images/youth/youth-06.jpg" decoding="async" loading="lazy" alt="">
+</picture></button>
+        <button class="gallery-thumb" data-index="6" aria-label="第7张：啦啦操表演"><picture>
+  <source media="(max-width: 820px)" srcset="assets/images/youth/youth-07-m.jpg" type="image/jpeg">
+  <img src="assets/images/youth/youth-07.jpg" decoding="async" loading="lazy" alt="">
+</picture></button>
+        <button class="gallery-thumb" data-index="7" aria-label="第8张：接力赛跑"><picture>
+  <source media="(max-width: 820px)" srcset="assets/images/youth/youth-08-m.jpg" type="image/jpeg">
+  <img src="assets/images/youth/youth-08.jpg" decoding="async" loading="lazy" alt="">
+</picture></button>
+        <button class="gallery-thumb" data-index="8" aria-label="第9张：迎新晚会"><picture>
+  <source media="(max-width: 820px)" srcset="assets/images/youth/youth-09-m.jpg" type="image/jpeg">
+  <img src="assets/images/youth/youth-09.jpg" decoding="async" loading="lazy" alt="">
+</picture></button>
+        <button class="gallery-thumb" data-index="9" aria-label="第10张：武术表演"><picture>
+  <source media="(max-width: 820px)" srcset="assets/images/youth/youth-10-m.jpg" type="image/jpeg">
+  <img src="assets/images/youth/youth-10.jpg" decoding="async" loading="lazy" alt="">
+</picture></button>
+      </div>
+      <div class="gallery-count" id="galleryCount">01 / 10</div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script>
+  // 放大查看兜底逻辑：用事件委托绑定，即使外部 JS 被缓存/未加载也能点击放大
+  (function () {
+    var lb = document.getElementById('imgLightbox');
+    var lbImg = document.getElementById('ilbImg');
+    var closeBtn = document.getElementById('ilbClose');
+    if (!lb || !lbImg) return;
+
+    function openViewer(el) {
+      var full = el.getAttribute('data-full');
+      var im = el.querySelector('img');
+      if (full) lbImg.src = full;
+      else if (im && im.src) lbImg.src = im.src;
+      lbImg.alt = (el.getAttribute('aria-label') || '图片放大') + '（放大）';
+      lb.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeViewer() {
+      lb.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    // 捕获阶段委托，确保点击图片（含内部 SVG / 说明文字）都能命中
+    document.addEventListener('click', function (e) {
+      var t = e.target;
+      while (t && t !== document) {
+        if (t.classList && t.classList.contains && (t.classList.contains('about-photo') || t.classList.contains('book-slide') || t.classList.contains('feature-collage-media'))) {
+          openViewer(t);
+          return;
+        }
+        t = t.parentNode;
+      }
+    }, true);
+
+    if (closeBtn) closeBtn.addEventListener('click', closeViewer);
+    lb.addEventListener('click', function (e) { if (e.target === lb) closeViewer(); });
+    document.addEventListener('keydown', function (e) {
+      if ((e.key === 'Escape' || e.key === 'Esc') && lb.classList.contains('open')) closeViewer();
+    });
+  })();
+
+  // 宣传片原生全屏按钮 → 灯箱放大观看（原生 controls 保持原样，透明热区承接点击）
+  (function () {
+    var video = document.getElementById('featureVideo');
+    var fullBtn = document.getElementById('fvExpand');
+    var vlb = document.getElementById('videoLightbox');
+    var vlVideo = document.getElementById('vlVideo');
+    var vlClose = document.getElementById('vlClose');
+    if (!video || !fullBtn || !vlb || !vlVideo) return;
+
+    var fvFallback = document.getElementById('fvFallback');
+    var fvRetry = document.getElementById('fvRetry');
+    var fvOpen = document.getElementById('fvOpen');
+    var vlFallback = document.getElementById('vlFallback');
+    var vlOpen = document.getElementById('vlOpen');
+    var PROMO = 'assets/video/school-promo.mp4';
+    var fallbackShown = false;
+
+    // 兜底“用系统播放器打开”的绝对地址（file:// 下也指向同一视频文件）
+    var promoUrl = PROMO;
+    try { promoUrl = new URL(PROMO, location.href).href; } catch (e) {}
+    if (fvOpen) fvOpen.href = promoUrl;
+    if (vlOpen) vlOpen.href = promoUrl;
+
+    function showFallback() {
+      if (fallbackShown) return;
+      fallbackShown = true;
+      if (fvFallback) fvFallback.hidden = false;
+    }
+    function hideFallback() {
+      fallbackShown = false;
+      if (fvFallback) fvFallback.hidden = true;
+    }
+
+    video.addEventListener('error', showFallback);
+    video.addEventListener('loadedmetadata', hideFallback);
+    video.addEventListener('canplay', hideFallback);
+
+    // 手机上部分浏览器既不报错也不加载，超时后给出兜底提示
+    var watchTimer = setTimeout(function () {
+      if (video.readyState === 0 && !video.error) showFallback();
+    }, 12000);
+    video.addEventListener('loadedmetadata', function () { clearTimeout(watchTimer); });
+    video.addEventListener('playing', function () { clearTimeout(watchTimer); });
+
+    if (fvRetry) {
+      fvRetry.addEventListener('click', function () {
+        hideFallback();
+        clearTimeout(watchTimer);
+        watchTimer = setTimeout(function () {
+          if (video.readyState === 0) showFallback();
+        }, 12000);
+        try { video.load(); } catch (e) {}
+        var p = video.play();
+        if (p && p.catch) p.catch(function () {});
+      });
+    }
+
+    // ---------- 灯箱 ----------
+    function showVlFallback() { if (vlFallback) vlFallback.hidden = false; }
+    function hideVlFallback() { if (vlFallback) vlFallback.hidden = true; }
+    vlVideo.addEventListener('error', showVlFallback);
+    vlVideo.addEventListener('loadedmetadata', hideVlFallback);
+    vlVideo.addEventListener('canplay', hideVlFallback);
+
+    function openVL() {
+      vlb.classList.add('open');
+      document.body.style.overflow = 'hidden';
+      hideVlFallback();
+      if (vlVideo.getAttribute('src') !== PROMO) {
+        vlVideo.setAttribute('src', PROMO);
+      }
+      var startAt = 0;
+      try { startAt = video.currentTime || 0; } catch (e) {}
+      function begin() {
+        try {
+          if (startAt > 0.2 && isFinite(vlVideo.duration)) {
+            vlVideo.currentTime = Math.min(startAt, Math.max(0, vlVideo.duration - 0.5));
+          }
+        } catch (e) {}
+        var p = vlVideo.play();
+        if (p && p.catch) p.catch(function () {});
+      }
+      if (vlVideo.readyState >= 1 && !vlVideo.error) {
+        begin();
+      } else {
+        var onMeta = function () {
+          vlVideo.removeEventListener('loadedmetadata', onMeta);
+          begin();
+        };
+        vlVideo.addEventListener('loadedmetadata', onMeta);
+        try { vlVideo.load(); } catch (e) {}
+        // 元数据迟迟不来时也尝试直接 play，失败会触发 error 显示兜底
+        setTimeout(function () {
+          vlVideo.removeEventListener('loadedmetadata', onMeta);
+          if (vlb.classList.contains('open') && vlVideo.readyState < 1) begin();
+        }, 2500);
+      }
+    }
+    function closeVL() {
+      vlb.classList.remove('open');
+      document.body.style.overflow = '';
+      try { vlVideo.pause(); } catch (e) {}
+      try { if (vlVideo.currentTime > 0) video.currentTime = vlVideo.currentTime; } catch (e) {}
+    }
+
+    fullBtn.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); openVL(); });
+    vlClose.addEventListener('click', closeVL);
+    vlb.addEventListener('click', function (e) { if (e.target === vlb || e.target === vlb.querySelector('.vl-stage')) closeVL(); });
+    document.addEventListener('keydown', function (e) {
+      if ((e.key === 'Escape' || e.key === 'Esc') && vlb.classList.contains('open')) closeVL();
+    });
+  })();
+
+  // 页脚 · 实时访问统计（站点自有接口 /api/visit，Netlify Functions + Netlify Blobs）
+  // · 每次打开页面 POST 一次：累计访问量 +1；仅当浏览器没有有效的匿名访客标识 Cookie 时，访问用户量 +1。
+  // · 刷新按钮、切回标签页、恢复联网、每 60 秒轮询都只 GET 读取，不增加任何数字。
+  // · 离线或接口不可用时只展示上次同步的缓存；没有缓存时显示“--”，不在前端伪造数字。
+  // · 统计自部署到 Netlify 起从 0 开始；旧版公共计数服务留下的本地缓存会被清除。
+  (function () {
+    var box = document.getElementById('footerVisits');
+    if (!box) return;
+    var elTotal = document.getElementById('visitTotal');
+    var elUsers = document.getElementById('visitUsers');
+    var elStatusText = document.getElementById('visitStatusText');
+    var elNote = document.getElementById('visitNote');
+    var btnRefresh = document.getElementById('visitRefresh');
+    var lbTotal = document.getElementById('visitLabelTotal');
+    var lbUsers = document.getElementById('visitLabelUsers');
+    var unTotal = document.getElementById('visitUnitTotal');
+    var unUsers = document.getElementById('visitUnitUsers');
+    if (!elTotal || !elUsers || !elStatusText || !elNote) return;
+
+    // 线上统计接口为同源 /api/visit；如需更换地址可在 <head> 中设置 window.CAMPUS_VISIT_ENDPOINT
+    var API = (window.CAMPUS_VISIT_ENDPOINT || '/api/visit') + '';
+    var STORE = 'cszy_visit_v2';
+    var LEGACY_STORE = 'cszy_visit_v1';
+    var REFRESH_MS = 60000;
+    var RETRY_MS = 15000;
+    var busy = false;
+    var timer = null;
+    var recordPending = false; // 打开时处于离线：恢复联网后补记这一次打开
+
+    function pad(n) { return n < 10 ? '0' + n : '' + n; }
+    function clockNow() {
+      var d = new Date();
+      return pad(d.getHours()) + ':' + pad(d.getMinutes()) + ':' + pad(d.getSeconds());
+    }
+    function fmt(n) {
+      try { return Number(n).toLocaleString('zh-CN'); } catch (e) { return String(n); }
+    }
+    function readStore() {
+      try {
+        var raw = localStorage.getItem(STORE);
+        return raw ? (JSON.parse(raw) || {}) : {};
+      } catch (e) { return {}; }
+    }
+    function writeStore(o) {
+      try { localStorage.setItem(STORE, JSON.stringify(o)); } catch (e) {}
+    }
+    function hasCache() {
+      var s = readStore();
+      return typeof s.total === 'number' && typeof s.users === 'number';
+    }
+    function setStatus(state, text) {
+      box.classList.remove('is-loading', 'is-live', 'is-offline');
+      box.classList.add('is-' + state);
+      elStatusText.textContent = text;
+    }
+    function cleanPair(total, users) {
+      total = Math.max(0, Math.floor(Number(total) || 0));
+      users = Math.max(0, Math.floor(Number(users) || 0));
+      return { total: total, users: Math.min(users, total) };
+    }
+    function showValues(total, users) {
+      elTotal.textContent = fmt(total);
+      elUsers.textContent = fmt(users);
+      if (lbTotal) lbTotal.textContent = '累计访问量';
+      if (lbUsers) lbUsers.textContent = '访问用户量';
+      if (unTotal) unTotal.textContent = '次';
+      if (unUsers) unUsers.textContent = '人';
+    }
+    function renderLive(total, users) {
+      showValues(total, users);
+      setStatus('live', '实时统计');
+      elNote.textContent = '每次打开计 1 次 · 仅新用户计 1 人 · 更新于 ' + clockNow();
+    }
+    function renderCachedLoading() {
+      if (!hasCache()) {
+        elTotal.textContent = '--';
+        elUsers.textContent = '--';
+        setStatus('loading', '正在连接统计服务…');
+        elNote.textContent = '正在连接访问统计服务…';
+        return;
+      }
+      var s = readStore();
+      var p = cleanPair(s.total, s.users);
+      showValues(p.total, p.users);
+      setStatus('loading', '正在同步访问数据…');
+      elNote.textContent = '正在同步最新访问数据…';
+    }
+    function renderOffline() {
+      if (hasCache()) {
+        var s = readStore();
+        var p = cleanPair(s.total, s.users);
+        showValues(p.total, p.users);
+        setStatus('offline', '离线统计 · 缓存数据');
+        elNote.textContent = '当前离线 · 显示上次同步' + (s.at ? '（' + s.at + '）' : '') + '的数据';
+      } else {
+        elTotal.textContent = '--';
+        elUsers.textContent = '--';
+        setStatus('offline', '统计服务未连接');
+        elNote.textContent = '暂时连不上统计服务，请稍后点击刷新重试';
+      }
+    }
+    function saveAndRender(data) {
+      if (!data || typeof data.totalVisits !== 'number' || typeof data.uniqueUsers !== 'number') return false;
+      var p = cleanPair(data.totalVisits, data.uniqueUsers);
+      var s = readStore();
+      s.total = p.total;
+      s.users = p.users;
+      s.at = clockNow();
+      writeStore(s);
+      renderLive(p.total, p.users);
+      return true;
+    }
+    function request(method, cb) {
+      var done = false;
+      function finish(err, data) {
+        if (done) return;
+        done = true;
+        cb(err, data);
+      }
+      var ctrl = null, to = null;
+      try { if (window.AbortController) ctrl = new AbortController(); } catch (e) {}
+      try { if (ctrl) to = setTimeout(function () { try { ctrl.abort(); } catch (e) {} }, 12000); } catch (e) {}
+      var opts = { method: method, credentials: 'same-origin', cache: 'no-store', headers: { 'Accept': 'application/json' } };
+      if (ctrl) opts.signal = ctrl.signal;
+      try {
+        fetch(API, opts).then(function (res) {
+          if (!res.ok) throw new Error('http ' + res.status);
+          return res.json();
+        }).then(function (data) {
+          if (to) clearTimeout(to);
+          if (!data || data.ok === false || typeof data.totalVisits !== 'number' || typeof data.uniqueUsers !== 'number') {
+            finish(new Error('bad response'));
+            return;
+          }
+          finish(null, data);
+        }).catch(function (err) {
+          if (to) clearTimeout(to);
+          finish(err || new Error('network'));
+        });
+      } catch (e) {
+        if (to) clearTimeout(to);
+        finish(e);
+      }
+    }
+    function schedule(delay) {
+      var wait = delay || REFRESH_MS;
+      clearTimeout(timer);
+      timer = setTimeout(function () {
+        if (document.hidden) { schedule(wait); return; }
+        poll();
+      }, wait);
+    }
+    // 只读刷新：不增加计数
+    function poll() {
+      if (busy) return;
+      if (navigator.onLine === false) {
+        renderOffline();
+        schedule(RETRY_MS);
+        return;
+      }
+      busy = true;
+      request('GET', function (err, data) {
+        busy = false;
+        if (!err && saveAndRender(data)) {
+          schedule(REFRESH_MS);
+        } else {
+          renderOffline();
+          schedule(RETRY_MS);
+        }
+      });
+    }
+    // 打开页面时记录一次访问：POST 只尝试一次，避免超时重试造成重复计数
+    function record() {
+      if (busy) return;
+      if (navigator.onLine === false) {
+        recordPending = true;
+        renderOffline();
+        schedule(RETRY_MS);
+        return;
+      }
+      recordPending = false;
+      busy = true;
+      request('POST', function (err, data) {
+        busy = false;
+        if (!err && saveAndRender(data)) {
+          schedule(REFRESH_MS);
+          return;
+        }
+        // 本次记录失败：不再重复 POST（防止响应丢失导致重复计数），只尝试读取当前数据
+        request('GET', function (err2, data2) {
+          if (!err2 && saveAndRender(data2)) {
+            schedule(REFRESH_MS);
+          } else {
+            renderOffline();
+            schedule(RETRY_MS);
+          }
+        });
+      });
+    }
+    function refreshNow() {
+      if (busy) return;
+      if (recordPending) { record(); return; }
+      poll();
+    }
+
+    // 清理旧版公共计数服务的本地缓存，新统计从 0 开始
+    try { localStorage.removeItem(LEGACY_STORE); } catch (e) {}
+
+    renderCachedLoading();
+
+    if (btnRefresh) {
+      btnRefresh.addEventListener('click', function () {
+        box.classList.add('is-refreshing');
+        setTimeout(function () { box.classList.remove('is-refreshing'); }, 900);
+        refreshNow();
+      });
+    }
+    document.addEventListener('visibilitychange', function () {
+      if (!document.hidden) refreshNow();
+    });
+    window.addEventListener('offline', function () {
+      if (!busy) renderOffline();
+    });
+    window.addEventListener('online', function () {
+      clearTimeout(timer);
+      refreshNow();
+    });
+
+    record();
+  })();
+  </script>
+</body>
+</html>

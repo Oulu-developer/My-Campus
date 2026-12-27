@@ -1,0 +1,9 @@
+{
+  "name": "cszy-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "长沙工业学院·长工学子网站：静态站点 + Netlify Functions 访问统计（/api/visit）与校园评语（/api/comments）",
+  "dependencies": {
+    "@netlify/blobs": "^11.1.14"
+  }
+}
